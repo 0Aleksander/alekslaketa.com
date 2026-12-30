@@ -24,100 +24,28 @@
   "sl": "Glavni meni"
  },
  "home_title": {
-  "en": "Aleksander Laketa — AI integrations",
-  "sl": "Aleksander Laketa — Integracije umetne inteligence"
+  "en": "Aleksander Laketa — AI for internal tools and business processes",
+  "sl": "Aleksander Laketa — AI za interna orodja in poslovne procese"
  },
  "home_desc": {
-  "en": "I’m Aleks. I help businesses connect AI to their email, CRM and internal tools.",
-  "sl": "Sem Aleks. Podjetjem pomagam povezati umetno inteligenco z e-pošto, CRM-jem in internimi orodji."
+  "en": "I’m Aleks. I help companies put AI into their internal tools and business processes, one real job at a time.",
+  "sl": "Sem Aleks. Podjetjem pomagam vključiti AI v interna orodja in poslovne procese. Lotimo se enega konkretnega opravila naenkrat."
  },
  "h1": {
-  "en": "AI integrations for the tools you <i>already use</i>",
-  "sl": "Umetna inteligenca v orodjih, ki jih <i>že uporabljaš</i>"
+  "en": "Where does AI belong in your business? <i>Let’s find out.</i>",
+  "sl": "Kje ti v podjetju pride prav AI? <i>Poglejva.</i>"
  },
  "lead": {
-  "en": "I’m Aleks. I help businesses connect AI to their email, CRM and internal tools. If your team keeps copying the same information from one place to another, show me how you do it today.",
-  "sl": "Sem Aleks. Podjetjem pomagam povezati umetno inteligenco z e-pošto, CRM-jem in internimi orodji. Če v ekipi kar naprej prepisujete iste podatke iz enega programa v drugega, mi pokaži, kako to počnete danes."
+  "en": "I’m Aleks. I help companies put AI into their internal tools and business processes. We pick one real job, try it, and keep it only if it holds up.",
+  "sl": "Sem Aleks. Podjetjem pomagam vključiti AI v interna orodja in poslovne procese. Skupaj izberemo eno konkretno opravilo in preizkusimo AI. Če se obnese, ostane."
  },
  "cta": {
   "en": "Book a 15-minute call",
   "sl": "Rezerviraj 15-minutni klic"
  },
  "cta2": {
-  "en": "Explore my experiments",
-  "sl": "Oglej si poskuse"
- },
- "ex_h": {
-  "en": "Should this order go straight into your CRM?",
-  "sl": "Bi to naročilo poslal naravnost v CRM?"
- },
- "ex_1": {
-  "en": "Imagine an order arrives by email. It says “same as last time”, but the customer has changed the delivery address. Which details would you let an assistant fill in? Which would you want someone to check?",
-  "sl": "Predstavljaj si, da po e-pošti dobiš naročilo. Piše »enako kot zadnjič«, naslov za dostavo pa je drug. Katere podatke bi prepustil pomočniku in katere bi raje preveril sam?"
- },
- "ex_2": {
-  "en": "I’d start by watching how your team handles one order. We could test an assistant that drafts the entry, flags the address change and waits for approval. Then we’d compare the time and corrections with doing it by hand. If you only get three orders a week, a saved reply might be enough.",
-  "sl": "Najprej bi pogledal, kako v ekipi obdelate eno naročilo. Lahko bi preizkusili pomočnika, ki pripravi osnutek vnosa, opozori na spremembo naslova in počaka na potrditev. Potem bi primerjali porabljeni čas in število popravkov z ročnim vnosom. Če dobite le tri naročila na teden, je morda dovolj že predloga za odgovor."
- },
- "ex_note": {
-  "en": "This is an invented example.",
-  "sl": "Ta primer sem si izmislil."
- },
- "s1_h": {
-  "en": "The order arrives",
-  "sl": "Dobiš naročilo"
- },
- "s1_quote": {
-  "en": "“Same as last time, please. We’ve moved, so send it to the new address below.”",
-  "sl": "»Enako kot zadnjič, prosim. Preselili smo se, zato nam naročilo pošljite na novi naslov, ki je napisan spodaj.«"
- },
- "s2_h": {
-  "en": "The assistant drafts the entry",
-  "sl": "Pomočnik pripravi osnutek vnosa"
- },
- "s2_k1": {
-  "en": "Customer",
-  "sl": "Stranka"
- },
- "s2_v1": {
-  "en": "found from the email",
-  "sl": "prepoznana po e-pošti"
- },
- "s2_k2": {
-  "en": "Order",
-  "sl": "Naročilo"
- },
- "s2_v2": {
-  "en": "copied from last time",
-  "sl": "prepisano iz prejšnjega naročila"
- },
- "s2_k3": {
-  "en": "Address",
-  "sl": "Naslov"
- },
- "s2_v3": {
-  "en": "changed, please check",
-  "sl": "spremenjen, preveri ga"
- },
- "s2_wait": {
-  "en": "It waits for approval.",
-  "sl": "Počaka na potrditev."
- },
- "s3_h": {
-  "en": "Someone on your team checks it",
-  "sl": "Nekdo iz tvoje ekipe preveri vnos"
- },
- "s3_p": {
-  "en": "They look at the new address, and only then does the order go into the CRM.",
-  "sl": "Pogleda, ali je novi naslov pravi, in šele potem gre naročilo v CRM."
- },
- "ex_more": {
-  "en": "I can also help with internal assistants that search approved documents, connections between apps, and repetitive admin.",
-  "sl": "Pomagam ti lahko tudi pri internih pomočnikih, ki iščejo po odobrenih dokumentih, pri povezovanju aplikacij in pri administrativnih opravilih, ki se kar naprej ponavljajo."
- },
- "about_full": {
-  "en": "I’m Aleksander Laketa, based near Nova Gorica in Slovenia. I’ve worked on production infrastructure and taught most of a day-long Kubernetes workshop for 30 people in Hamburg. When a new AI tool comes out, I like giving it a job where I can check the answer.",
-  "sl": "Sem Aleksander Laketa iz okolice Nove Gorice. Delal sem s produkcijsko infrastrukturo in v Hamburgu vodil večji del celodnevne delavnice o Kubernetesu za 30 udeležencev. Ko izide novo orodje z umetno inteligenco, mu rad dam nalogo, pri kateri lahko preverim rezultat."
+  "en": "See what I’ve tried",
+  "sl": "Kaj sem že preizkusil"
  },
  "photo_alt": {
   "en": "Aleks mid-sentence behind a laptop at the workshop, one hand raised, wearing a black sweater and a headset microphone.",
@@ -128,8 +56,8 @@
   "sl": "Hamburg, september 2026"
  },
  "exp_h": {
-  "en": "Let’s <i>find out.</i>",
-  "sl": "Pa <i>poglejmo.</i>"
+  "en": "What I’ve <i>found out</i> so far",
+  "sl": "Kaj sem do zdaj <i>ugotovil?</i>"
  },
  "office_t": {
   "en": "140 correct invoices. Why did the AI office say it was stuck?",
@@ -169,27 +97,27 @@
  },
  "tool_s": {
   "en": "The AI could already read the logs directly.",
-  "sl": "Umetna inteligenca je že znala sama brati dnevnike."
+  "sl": "AI je že sam znal brati dnevnike."
  },
  "all_l": {
-  "en": "All experiments",
-  "sl": "Vsi poskusi"
+  "en": "See everything I’ve tried",
+  "sl": "Poglej vse poskuse"
  },
  "close_h": {
-  "en": "What does your team keep doing <i>by hand?</i>",
-  "sl": "Kaj v ekipi še vedno delate <i>ročno?</i>"
+  "en": "Show me the job everyone <i>complains about.</i>",
+  "sl": "Pokaži mi, nad čim se pri vas vsi <i>pritožujejo.</i>"
  },
  "close_p": {
-  "en": "Bring one example to a 15-minute call. We’ll talk through where the time goes and whether anything is worth automating.",
-  "sl": "Na 15-minutnem klicu mi pokaži en primer. Skupaj bova pogledala, kje izgubljate čas in kaj se splača avtomatizirati."
+  "en": "Bring it to a 15-minute call. We’ll work out what it costs you now and whether AI belongs anywhere near it.",
+  "sl": "Vzemiva si 15 minut za klic. Pogledava, koliko vas to delo zdaj stane in ali ima AI tu sploh kaj iskati."
  },
  "close_mail": {
   "en": "Or write to me at",
   "sl": "Lahko mi tudi pišeš na"
  },
  "credits": {
-  "en": "Pictures: the Flammarion engraving, 1888; a pastry kitchen by Bénard; fishermen from the Wellcome Collection; bread from Pompeii, 1868; the man with the hourglass by C. G. Schultze, 1770, Wellcome Collection; the Solkan bridge by Ludwig Michalek, about 1905. Photo: iamtu.gallery.",
-  "sl": "Na slikah so Flammarionova gravura iz leta 1888, Bénardova upodobitev slaščičarske kuhinje, ribiča iz zbirke Wellcome Collection, kruh iz Pompejev iz leta 1868, mož s peščeno uro, ki ga je leta 1770 upodobil C. G. Schultze (Wellcome Collection), in solkanski most, ki ga je okoli leta 1905 upodobil Ludwig Michalek. Fotografija je delo iamtu.gallery."
+  "en": "Pictures: the Flammarion engraving, 1888; the Tower of Babel by Gustave Doré, 1866; a pastry kitchen by Bénard; fishermen from the Wellcome Collection; bread from Pompeii, 1868; the man with the hourglass by C. G. Schultze, 1770, Wellcome Collection; the Solkan bridge by Ludwig Michalek, about 1905. Photo: iamtu.gallery.",
+  "sl": "Na slikah so Flammarionova gravura iz leta 1888, babilonski stolp, ki ga je leta 1866 upodobil Gustave Doré, Bénardova upodobitev slaščičarske kuhinje, ribiča iz zbirke Wellcome Collection, kruh iz Pompejev iz leta 1868, mož s peščeno uro, ki ga je leta 1770 upodobil C. G. Schultze (Wellcome Collection), in solkanski most, ki ga je okoli leta 1905 upodobil Ludwig Michalek. Fotografija je delo iamtu.gallery."
  },
  "arch_title": {
   "en": "Experiments — Aleksander Laketa",
@@ -200,8 +128,8 @@
   "sl": "Kaj sem preizkusil z umetno inteligenco in kako se je izšlo, tudi takrat, ko mi ni uspelo."
  },
  "arch_p": {
-  "en": "I’m Aleks. I try things with AI and write down what happened, including when it doesn’t work out.",
-  "sl": "Sem Aleks. Z umetno inteligenco preizkušam različne stvari in si zapišem, kaj se je zgodilo, tudi ko mi kaj ne uspe."
+  "en": "I try things with AI and write down what happened, including when I lose.",
+  "sl": "Z AI preizkušam različne stvari in pišem o tem, kako se je izšlo. Tudi ko izgubim."
  },
  "tool_p1": {
   "en": "I asked Claude to write me a tool that reads computer logs, because no person should have to. It wrote the whole thing in four minutes, and on neat examples it worked.",
@@ -255,29 +183,13 @@
   "en": "An etching of the Solkan railway bridge going up in 1904 and 1905: a huge stone arch held by timber scaffolding over the river, with tiny workers all over it.",
   "sl": "Jedkanica prikazuje gradnjo solkanskega železniškega mostu v letih 1904 in 1905. Nad reko lesen oder podpira ogromen kamnit lok, po vsem odru pa se vidijo drobcene postave delavcev."
  },
- "oven_t": {
-  "en": "Out of the oven",
-  "sl": "Iz peči"
- },
- "oven_s": {
-  "en": "This was the opening of my old website. Keep scrolling and you’ll see where the world was the whole time.",
-  "sl": "Tako se je začela moja stara spletna stran. Pomakni se še malo navzdol in videl boš, kje je bil svet ves ta čas."
- },
- "oven_end": {
-  "en": "So that’s how it’s <i>made.</i>",
-  "sl": "A tako se to <i>naredi.</i>"
- },
- "oven_alt": {
-  "en": "The whole engraved world is a round loaf in the oven of an old bakery kitchen.",
-  "sl": "Ves svet z gravure je pravzaprav okrogel hlebec v peči stare pekarne."
- },
  "back": {
   "en": "All experiments",
   "sl": "Vsi poskusi"
  },
  "by": {
-  "en": "By Aleksander Laketa. I help businesses connect AI to the tools they already use.",
-  "sl": "Napisal Aleksander Laketa. Podjetjem pomagam povezati umetno inteligenco z orodji, ki jih že uporabljajo."
+  "en": "By Aleksander Laketa. I help companies put AI into their internal tools and business processes.",
+  "sl": "Napisal Aleksander Laketa. Podjetjem pomagam vključiti AI v interna orodja in poslovne procese."
  },
  "office_lead": {
   "en": "One simulated office got all 140 invoice checks right. It still reported a “systemic impasse”. Every agent had been given different invoices, and I hadn’t told them.",
@@ -324,8 +236,8 @@
   "sl": "Ali lahko pomočnik, preden opozori, da se dva človeka ne strinjata, ugotovi, ali sploh gledata isto naročilo?"
  },
  "office_alt": {
-  "en": "An engraving of a crowded old pastry kitchen where every cook is busy with something different.",
-  "sl": "Gravura prikazuje staro slaščičarsko kuhinjo, polno ljudi, kjer ima vsak kuhar opravka z nečim drugim."
+  "en": "Doré’s engraving of the Tower of Babel, with a crowd of people who can no longer understand each other.",
+  "sl": "Doréjeva gravura babilonskega stolpa z množico ljudi, ki se med seboj ne razumejo več."
  },
  "bread_p1": {
   "en": "There were four stalls on one street: mine and three run by AI models. Every morning we told each other what we were going to charge. Then each of us set the real price in secret.",
@@ -432,7 +344,151 @@
   "sl": "Nazaj na začetek"
  },
  "og_alt": {
-  "en": "Aleksander Laketa. AI integrations for the tools you already use. A man pushes his head through an engraved sky.",
-  "sl": "Aleksander Laketa. Umetna inteligenca v orodjih, ki jih že uporabljaš. Na gravuri moški moli glavo skozi nebo."
+  "en": "Aleksander Laketa. Where does AI belong in your business? Let’s find out. A man pushes his head through an engraved sky.",
+  "sl": "Aleksander Laketa. Kje ti v podjetju pride prav AI? Poglejva. Na gravuri moški moli glavo skozi nebo."
+ },
+ "f1": {
+  "en": "AI gets sold as a whole new <i>universe.</i>",
+  "sl": "AI nam prodajajo kot čisto novo <i>vesolje.</i>"
+ },
+ "f2": {
+  "en": "Your company looks more like <i>this.</i>",
+  "sl": "Pri vas je verjetno bolj <i>takole.</i>"
+ },
+ "f2p": {
+  "en": "Everyone’s busy, and half of how it works lives in people’s heads. Follow the blue circle. That’s where I’d look at AI first.",
+  "sl": "Vsi imajo polne roke dela, pol stvari pa sploh ni nikjer zapisanih. Sledi modremu krogu. Tam bi jaz najprej preizkusil AI."
+ },
+ "j1": {
+  "en": "“Didn’t we already <i>count these?</i>”",
+  "sl": "»A nismo tega že <i>prešteli?</i>«"
+ },
+ "j1p": {
+  "en": "Stock, production, month-end reports. Let software compare the numbers, and give a person the ones that don’t add up.",
+  "sl": "Naj program primerja številke iz evidenc zalog, proizvodnje in mesečnih poročil. Kar se ne ujema, naj da nekomu v pregled."
+ },
+ "j2": {
+  "en": "“Where did we put <i>that?</i>”",
+  "sl": "»Kam smo že dali <i>tisto?</i>«"
+ },
+ "j2p": {
+  "en": "Contracts, manuals, old projects. An internal assistant can find the right page and show you where it got the answer.",
+  "sl": "Med pogodbami, navodili in dokumentacijo starih projektov ti lahko interni AI pomočnik poišče pravo stran in pokaže, od kod mu odgovor."
+ },
+ "j3": {
+  "en": "“Only Marko can <i>price that.</i>”",
+  "sl": "»Samo Marko zna to <i>ovrednotiti.</i>«"
+ },
+ "j3p": {
+  "en": "AI can draft the quote from your past jobs. Marko still sets the price.",
+  "sl": "AI lahko na podlagi vaših preteklih naročil pripravi osnutek ponudbe. Ceno še vedno določi Marko."
+ },
+ "j4": {
+  "en": "The dog is fine <i>as he is.</i>",
+  "sl": "Psu je čisto dobro <i>tako.</i>"
+ },
+ "j4p": {
+  "en": "Some jobs don’t need AI. When yours is one of them, I’ll tell you.",
+  "sl": "Za nekatera opravila AI ne rabiš. Če je pri vas tako, ti bom to tudi povedal."
+ },
+ "how_h": {
+  "en": "How we’d <i>start</i>",
+  "sl": "Kako se <i>lotimo dela?</i>"
+ },
+ "w1": {
+  "en": "I watch how you do it now.",
+  "sl": "Pogledam, kako delate zdaj."
+ },
+ "w1p": {
+  "en": "On a call or in the building. I want to hear it from the people who do the job.",
+  "sl": "Lahko se slišimo ali pa pridem k vam. Zanima me, kaj imajo povedati ljudje, ki to delo opravljajo."
+ },
+ "w2": {
+  "en": "We pick one job.",
+  "sl": "Izberemo eno opravilo."
+ },
+ "w2p": {
+  "en": "The one that eats the most time, or goes wrong most often.",
+  "sl": "Izberemo tisto, ki vam vzame največ časa ali pri katerem gre največkrat kaj narobe."
+ },
+ "w3": {
+  "en": "We try it next to the old way.",
+  "sl": "Isto delo opravimo še z AI."
+ },
+ "w3p": {
+  "en": "Your team checks the results, so you can see where it’s wrong.",
+  "sl": "V ekipi primerjate rezultate obeh načinov dela in hitro vidite, kje ga AI polomi."
+ },
+ "w4": {
+  "en": "You decide if it stays.",
+  "sl": "Ti odločiš, ali AI ostane."
+ },
+ "w4p": {
+  "en": "If it isn’t better, we stop there.",
+  "sl": "Če ni nič bolje kot prej, tu končamo."
+ },
+ "about_h": {
+  "en": "Hi, I’m <i>Aleks.</i>",
+  "sl": "Živjo, sem <i>Aleks.</i>"
+ },
+ "about_1": {
+  "en": "I live near Nova Gorica in Slovenia. I’ve worked on production infrastructure, and in Hamburg I taught most of a day-long Kubernetes workshop to 30 people.",
+  "sl": "Živim v okolici Nove Gorice. Delal sem s produkcijsko infrastrukturo, v Hamburgu pa sem za 30 ljudi vodil večji del celodnevne delavnice o Kubernetesu."
+ },
+ "about_2": {
+  "en": "I don’t much mind which AI you end up using, as long as it’s safe and worth the money. The people who have to work with it matter more.",
+  "sl": "Meni je precej vseeno, kateri AI na koncu uporabljate, dokler je varen in se vam splača. Bolj me zanimajo ljudje, ki bodo morali z njim delati."
+ },
+ "about_3": {
+  "en": "When something new comes out, I give it a job where I can check the answer. Sometimes it goes well. The other times make better stories.",
+  "sl": "Ko pride na trg kaj novega, mu dam nalogo, pri kateri lahko preverim odgovor. Včasih gre vse lepo po načrtu. Drugič pa imam vsaj boljšo zgodbo."
+ },
+ "exp_p": {
+  "en": "I try things with AI and write down what happened, including when I lose.",
+  "sl": "Z AI preizkušam različne stvari in pišem o tem, kako se je izšlo. Tudi ko izgubim."
+ },
+ "x_office": {
+  "en": "Every invoice was right. The AI office still said it was <i>stuck.</i>",
+  "sl": "Vsi računi so bili pravilni, AI pisarna pa je kar trdila, da je <i>obtičala.</i>"
+ },
+ "x_bread": {
+  "en": "I sold bread against three AIs. I came <i>third.</i>",
+  "sl": "V prodaji kruha sem se pomeril s tremi AI-ji. Bil sem <i>tretji.</i>"
+ },
+ "x_tool": {
+  "en": "AI wrote me a tool in four minutes. I didn’t <i>need it.</i>",
+  "sl": "AI mi je v štirih minutah napisal orodje, ki ga sploh nisem <i>rabil.</i>"
+ },
+ "x_boat": {
+  "en": "AI sent me looking for a part my engine <i>doesn’t have.</i>",
+  "sl": "AI me je poslal iskat del, ki ga moj motor <i>sploh nima.</i>"
+ },
+ "x_bridge": {
+  "en": "Next: switch off a whole cloud region and time the <i>way back.</i>",
+  "sl": "Naslednjič izklopim celo regijo v oblaku in izmerim, kako hitro bo vse <i>spet delalo.</i>"
+ },
+ "x_game": {
+  "en": "Play the bread game",
+  "sl": "Preizkusi igro s peko kruha"
+ },
+ "film_label": {
+  "en": "A walk through a busy kitchen",
+  "sl": "Sprehod po kuhinji, kjer imajo vsi polne roke dela"
+ },
+ "film_alt": {
+  "en": "An old engraving of a crowded pastry kitchen, with everyone busy at a different job.",
+  "sl": "Stara gravura slaščičarske kuhinje, polne ljudi, kjer vsak počne nekaj drugega."
+ },
+ "babel_alt": {
+  "en": "Doré’s engraving of the Tower of Babel, with a crowd of people who can no longer understand each other.",
+  "sl": "Doréjeva gravura babilonskega stolpa z množico ljudi, ki se med seboj ne razumejo več."
+ },
+ "x_bread_s": {
+  "en": "Five days in a simulated market. We told each other our prices, then set the real ones in secret.",
+  "sl": "Pet dni smo prodajali kruh na simulirani tržnici. Najprej smo napovedali cene, potem pa na skrivaj določili dejanske."
+ },
+ "x_boat_s": {
+  "en": "The clue that mattered was one we could see ourselves.",
+  "sl": "Tisto, kar nam je pomagalo najti vzrok, smo opazili sami."
  }
 }

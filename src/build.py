@@ -12,7 +12,6 @@ PATHS = {
     'archive': {'en': '/en/experiments/', 'sl': '/sl/poskusi/'},
     'office': {'en': '/en/experiments/ai-office/', 'sl': '/sl/poskusi/pisarna/'},
     'bread': {'en': '/en/experiments/bread/', 'sl': '/sl/poskusi/kruh/'},
-    'oven': {'en': '/en/experiments/out-of-the-oven/', 'sl': '/sl/poskusi/iz-pecice/'},
 }
 MARK = '<svg viewBox="0 0 400 400" fill="currentColor" aria-hidden="true">' + open(os.path.join(ROOT, 'src/mark.txt')).read().strip() + '</svg>'
 F = '/assets/fonts/'
@@ -73,11 +72,11 @@ class Page:
     def top(self):
         return f'''<a class="skip" href="#main">{self.t('skip')}</a>
 <header class="top">
-<a class="name" href="{self.to('home')}">{MARK}Aleksander Laketa</a>
+<a class="name" href="{self.to('home')}">{MARK}<span>Aleksander Laketa</span></a>
 <nav aria-label="{self.t('nav_label')}">
-<a href="{self.to('home', 'how')}">{self.t('nav_how')}</a>
-<a href="{self.to('archive') if self.key != 'home' else '#experiments'}"{' aria-current="page"' if self.key == 'archive' else ''}>{self.t('nav_exp')}</a>
-<a href="{self.to('home', 'about')}">{self.t('nav_about')}</a>
+<a class="wide" href="{self.to('home', 'how')}">{self.t('nav_how')}</a>
+<a class="mid" href="{self.to('archive') if self.key != 'home' else '#experiments'}"{' aria-current="page"' if self.key == 'archive' else ''}>{self.t('nav_exp')}</a>
+<a class="wide" href="{self.to('home', 'about')}">{self.t('nav_about')}</a>
 {self.lang()}
 <a class="go small" href="{CAL}">{self.t('nav_call')}</a>
 </nav>
@@ -107,55 +106,58 @@ class Page:
 
     def home(self):
         t = self.t
-        pre = '<link rel="preload" href="/assets/site/sky-m.webp" as="image" media="(max-aspect-ratio: 105/100), (max-width: 899px)">\n<link rel="preload" href="/assets/site/sky-d.webp" as="image" media="(min-aspect-ratio: 105/100) and (min-width: 900px)">\n' + f'<link rel="preload" href="{F}pinyon-script-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n'
+        pre = '<link rel="preload" href="/assets/site/sky-m.webp" as="image" media="(max-aspect-ratio: 105/100)">\n<link rel="preload" href="/assets/site/sky-d.webp" as="image" media="(min-aspect-ratio: 105/100)">\n' + f'<link rel="preload" href="{F}pinyon-script-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n<script type="module" src="/assets/site/film.js"></script>\n'
+        job = lambda i: f'<div class="cap job j{i}"><img src="/assets/site/job-{i}.webp" width="640" height="640" loading="lazy" alt=""><div><h2>{t(f"j{i}")}</h2><p>{t(f"j{i}p")}</p></div></div>'
+        step = lambda i: f'<li><h3>{t(f"w{i}")}</h3><p>{t(f"w{i}p")}</p></li>'
+        def tile(cls, img, w, h, key, href, sub, small=''):
+            src = f'<source media="(max-width: 820px)" srcset="/assets/site/{small}.webp">' if small else ''
+            return f'<article class="{cls}"><picture>{src}<img src="/assets/site/{img}.webp" width="{w}" height="{h}" loading="lazy" alt=""></picture><h3><a href="{href}">{t(key)}</a></h3>{f"<p>{sub}</p>" if sub else ""}</article>'
         return self.head(t('home_title'), self.plain('home_desc'), pre) + f'''<body class="home">
 {self.top()}
 <main id="main" tabindex="-1">
-<section class="hero" aria-labelledby="h1">
+<section class="film" aria-label="{self.plain('film_label')}">
+<div class="pin">
+<div class="sky" aria-hidden="true"><picture><source media="(max-aspect-ratio: 105/100)" srcset="/assets/site/sky-m.webp" width="1000" height="1126"><img src="/assets/site/sky-d.webp" width="1500" height="1197" alt="" fetchpriority="high"></picture></div>
+<canvas aria-hidden="true"></canvas>
+<div class="shards" aria-hidden="true"><img src="/assets/home/shard-0.webp" width="420" height="420" alt=""><img src="/assets/home/shard-2.webp" width="420" height="420" alt=""><img src="/assets/home/shard-5.webp" width="420" height="420" alt=""></div>
 <div class="say">
-<h1 id="h1">{t('h1')}</h1>
+<h1>{t('h1')}</h1>
 <p>{t('lead')}</p>
 <p class="act"><a class="go" href="{CAL}">{t('cta')}</a><a href="#experiments">{t('cta2')}</a></p>
 </div>
-<div class="sky" aria-hidden="true"><picture><source media="(max-aspect-ratio: 105/100), (max-width: 899px)" srcset="/assets/site/sky-m.webp" width="1000" height="1126"><img src="/assets/site/sky-d.webp" width="1500" height="1197" alt="" fetchpriority="high"></picture></div>
-<div class="shards" aria-hidden="true"><img src="/assets/home/shard-0.webp" width="420" height="420" alt=""><img src="/assets/home/shard-2.webp" width="420" height="420" alt=""></div>
+<div class="caps">
+<div class="cap f1"><h2>{t('f1')}</h2></div>
+<div class="cap f2"><h2>{t('f2')}</h2><p>{t('f2p')}</p><img src="/assets/home/room-d.webp" width="3000" height="1521" loading="lazy" alt="{self.plain('film_alt')}"></div>
+{job(1)}
+{job(2)}
+{job(3)}
+{job(4)}
+</div>
+</div>
 </section>
 
 <section class="how" id="how" aria-labelledby="how-h">
-<div class="ask"><h2 id="how-h">{t('ex_h')}</h2>
-<p>{t('ex_1')}</p></div>
-<div class="path">
-<svg class="wide" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true"><path class="fine" d="M-40,330 C70,40 230,30 360,190 S600,420 700,260 S900,-20 1040,60"/><path class="swell" d="M-40,330 C70,40 230,30 360,190 S600,420 700,260 S900,-20 1040,60" transform="translate(0 17)"/></svg>
-<svg class="tall" viewBox="0 0 100 1000" preserveAspectRatio="none" aria-hidden="true"><path class="fine" d="M-10,60 C120,120 110,260 50,340 S-20,560 55,680 S90,770 45,800"/><path class="swell" d="M-10,60 C120,120 110,260 50,340 S-20,560 55,680 S90,770 45,800" transform="translate(7 0)"/></svg>
-<ol>
-<li class="letter"><div><h3>{t('s1_h')}</h3><p class="quote">{t('s1_quote')}</p></div></li>
-<li class="draft"><h3>{t('s2_h')}</h3>
-<dl><div><dt>{t('s2_k1')}</dt><dd>{t('s2_v1')}</dd></div><div><dt>{t('s2_k2')}</dt><dd>{t('s2_v2')}</dd></div><div class="flag"><dt>{t('s2_k3')}</dt><dd>{t('s2_v3')}</dd></div></dl>
-<p>{t('s2_wait')}</p></li>
-<li class="check"><img src="/assets/site/check.webp" width="900" height="878" alt="" loading="lazy"><div><h3>{t('s3_h')}</h3><p>{t('s3_p')}</p></div></li>
-</ol>
-</div>
-<div class="then"><p>{t('ex_2')}</p><p>{t('ex_note')} {t('ex_more')}</p></div>
+<h2 id="how-h">{t('how_h')}</h2>
+<ol>{step(1)}{step(2)}{step(3)}{step(4)}</ol>
+<img src="/assets/site/peel.webp" width="1000" height="1000" loading="lazy" alt="">
 </section>
 
 <section class="about" id="about" aria-labelledby="about-h">
-<figure><img src="/assets/site/aleks-1100.webp" srcset="/assets/site/aleks-640.webp 640w, /assets/site/aleks-1100.webp 1100w" sizes="(max-width: 820px) 90vw, 42vw" width="1100" height="1149" loading="lazy" alt="{self.plain('photo_alt')}"><figcaption>{t('photo_cap')}</figcaption></figure>
-<div><h2 id="about-h" class="vh">{t('nav_about')}</h2><p>{t('about_full')}</p></div>
+<figure><img src="/assets/site/aleks-1100.webp" srcset="/assets/site/aleks-640.webp 640w, /assets/site/aleks-1100.webp 1100w" sizes="(max-width: 820px) 100vw, 50vw" width="1100" height="1149" loading="lazy" alt="{self.plain('photo_alt')}"><figcaption>{t('photo_cap')}</figcaption></figure>
+<div><h2 id="about-h">{t('about_h')}</h2><p>{t('about_1')}</p><p>{t('about_2')}</p><p>{t('about_3')}</p></div>
 </section>
 
 <section class="exp" id="experiments" aria-labelledby="exp-h">
-<h2 id="exp-h">{t('exp_h')}</h2>
-<article class="office">
-<picture><source media="(max-width: 820px)" srcset="/assets/site/kitchen-m.webp" width="1000" height="506"><img src="/assets/site/kitchen.webp" width="1900" height="961" loading="lazy" alt="{self.plain('office_alt')}"></picture>
-<div><h3><a href="{self.to('office')}">{t('office_t')}</a></h3><p>{t('office_s')}</p><p><a href="{self.to('office')}">{t('office_l')}</a></p></div>
-</article>
-<article class="bread">
-<div><h3><a href="{self.to('bread')}">{t('bread_t')}</a></h3><p>{t('bread_s')}</p><p class="links"><a href="{self.to('bread')}">{t('bread_l')}</a><a href="{self.to('bread', 'game')}">{t('game_l')}</a></p></div>
-{self.loaves()}
-</article>
-<p class="more"><a href="{self.to('archive', 'log-tool')}">{t('tool_t')}</a> <span>{t('tool_s')}</span></p>
-<p class="more"><a href="{self.to('archive')}">{t('all_l')}</a></p>
+<header><h2 id="exp-h">{t('exp_h')}</h2><p>{t('exp_p')}</p></header>
+<div class="wall">
+{tile('w-office', 'babel', 1100, 1386, 'x_office', self.to('office'), t('office_s'), 'babel-m')}
+<article class="w-bread">{self.loaves()}<h3><a href="{self.to('bread')}">{t('x_bread')}</a></h3><p>{t('x_bread_s')}</p><p class="play"><a href="{self.to('bread', 'game')}">{t('x_game')}</a></p></article>
+{tile('w-boat', 'boat-ink', 1000, 775, 'x_boat', self.to('archive', 'boat'), t('x_boat_s'))}
+{tile('w-tool', 'waiting-ink', 760, 994, 'x_tool', self.to('archive', 'log-tool'), t('tool_s'))}
+</div>
 </section>
+<section class="next"><picture><source media="(max-width: 820px)" srcset="/assets/home/bridge-m.webp"><img src="/assets/home/bridge-d.webp" width="2313" height="1835" loading="lazy" alt="{self.plain('bridge_alt')}"></picture>
+<div><h2><a href="{self.to('archive', 'bridge')}">{t('x_bridge')}</a></h2><p>{t('bridge_tag')}</p><p><a href="{self.to('archive')}">{t('all_l')}</a></p></div></section>
 
 ''' + self.close(True)
 
@@ -174,18 +176,17 @@ class Page:
         t = self.t
         pic = lambda n, w, h, alt, m='': f'<picture><source media="(max-width: 820px)" srcset="/assets/home/{n}-m.webp">' + f'<img src="/assets/home/{m or n}.webp" width="{w}" height="{h}" loading="lazy" alt="{self.plain(alt)}"></picture>'
         return self.sub(t('arch_title'), self.plain('arch_desc'), t('exp_h'), t('arch_p'), back=False) + f'''<div class="two">
-<article><img src="/assets/site/kitchen-m.webp" width="1000" height="506" alt=""><h2><a href="{self.to('office')}">{t('office_t')}</a></h2><p>{t('office_s')}</p><p><a href="{self.to('office')}">{t('office_l')}</a></p></article>
+<article><img src="/assets/site/babel.webp" width="1100" height="1386" alt=""><h2><a href="{self.to('office')}">{t('office_t')}</a></h2><p>{t('office_s')}</p><p><a href="{self.to('office')}">{t('office_l')}</a></p></article>
 <article>{self.loaves()}<h2><a href="{self.to('bread')}">{t('bread_t')}</a></h2><p>{t('bread_s')}</p><p class="links"><a href="{self.to('bread')}">{t('bread_l')}</a><a href="{self.to('bread', 'game')}">{t('game_l')}</a></p></article>
 </div>
 <article class="note blue" id="log-tool">{pic('waiting', 1050, 1373, 'tool_alt')}<div><h2>{t('tool_t')}</h2><p>{t('tool_p1')}</p><p>{t('tool_p2')}</p></div></article>
 <article class="note blue flip" id="boat">{pic('boat', 1400, 1085, 'boat_alt')}<div><h2>{t('boat_t')}</h2><p>{t('boat_p1')}</p><p>{t('boat_p2')}</p><p>{t('boat_p3')}</p></div></article>
 <article class="bridge" id="bridge"><div><p class="tag">{t('bridge_tag')}</p><h2>{t('bridge_t')}</h2><p>{t('bridge_p1')}</p><p>{t('bridge_p2')}</p></div>{pic('bridge', 2313, 1835, 'bridge_alt', 'bridge-d')}</article>
-<article class="ovenlink"><h2><a href="{self.to('oven')}">{t('oven_t')}</a></h2><p>{t('oven_s')}</p></article>
 ''' + self.close()
 
     def office(self):
         t = self.t
-        art = '<picture><source media="(max-width: 820px)" srcset="/assets/site/kitchen-m.webp" width="1000" height="506">' + f'<img src="/assets/site/kitchen.webp" width="1900" height="961" alt="{self.plain("office_alt")}"></picture>\n'
+        art = '<picture><source media="(max-width: 820px)" srcset="/assets/site/babel-m.webp" width="640" height="806">' + f'<img src="/assets/site/babel.webp" width="1100" height="1386" alt="{self.plain("office_alt")}"></picture>\n'
         return self.sub(f"{self.plain('office_t')} — Aleksander Laketa", self.plain('office_desc'), t('office_t'), t('office_lead'), art) + f'''<div class="read">
 <div class="versus"><p><b>140/140</b> {t('office_a')}</p><p><b><i>{t('office_q')}</i></b> {t('office_b')}</p></div>
 <h2>{t('office_h1')}</h2><p>{t('office_p1')}</p><p>{t('office_p2')}</p>
@@ -224,18 +225,6 @@ class Page:
 <script type="application/json" id="words">{data}</script>
 <script type="module" src="/assets/site/game.js"></script>
 </section>
-''' + self.close()
-
-    def oven(self):
-        t = self.t
-        extra = '<link rel="stylesheet" href="/assets/site/oven.css">\n<noscript><style>.pull{height:auto!important}.pin{display:none!important}.still{display:block!important}</style></noscript>\n'
-        return self.sub(f"{t('oven_t')} — Aleksander Laketa", self.plain('oven_s'), t('oven_t'), t('oven_s'), extra=extra) + f'''<section class="pull" aria-label="{self.plain('oven_alt')}">
-<div class="pin" aria-hidden="true"><canvas></canvas><div class="words"><p class="line">{t('exp_h').replace(' <i>', ' <span>').replace('</i>', '</span>')}</p></div>
-<div class="pieces"><img src="/assets/home/shard-0.webp" alt=""><img src="/assets/home/shard-3.webp" alt=""><img src="/assets/home/shard-2.webp" alt=""><img src="/assets/home/shard-5.webp" alt=""></div>
-<p class="endline">{t('oven_end')}</p></div>
-<div class="still"><p>{t('oven_end')}</p><img src="/assets/home/room-m.webp" width="1589" height="2571" alt="" loading="lazy"></div>
-</section>
-<script type="module" src="/assets/home/oven.js"></script>
 ''' + self.close()
 
 

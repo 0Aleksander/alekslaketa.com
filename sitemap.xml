@@ -48,16 +48,4 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://alekslaketa.com/en/experiments/bread/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://alekslaketa.com/en/experiments/bread/"/>
   </url>
-  <url>
-    <loc>https://alekslaketa.com/en/experiments/out-of-the-oven/</loc>
-    <xhtml:link rel="alternate" hreflang="sl" href="https://alekslaketa.com/sl/poskusi/iz-pecice/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alekslaketa.com/en/experiments/out-of-the-oven/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alekslaketa.com/en/experiments/out-of-the-oven/"/>
-  </url>
-  <url>
-    <loc>https://alekslaketa.com/sl/poskusi/iz-pecice/</loc>
-    <xhtml:link rel="alternate" hreflang="sl" href="https://alekslaketa.com/sl/poskusi/iz-pecice/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alekslaketa.com/en/experiments/out-of-the-oven/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alekslaketa.com/en/experiments/out-of-the-oven/"/>
-  </url>
 </urlset>
