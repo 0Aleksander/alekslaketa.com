@@ -1,0 +1,438 @@
+{
+ "nav_how": {
+  "en": "How I work",
+  "sl": "Kako delam"
+ },
+ "nav_exp": {
+  "en": "Experiments",
+  "sl": "Poskusi"
+ },
+ "nav_about": {
+  "en": "About",
+  "sl": "O meni"
+ },
+ "nav_call": {
+  "en": "Book a call",
+  "sl": "Rezerviraj klic"
+ },
+ "skip": {
+  "en": "Skip to the content",
+  "sl": "Preskoči na vsebino"
+ },
+ "nav_label": {
+  "en": "Main menu",
+  "sl": "Glavni meni"
+ },
+ "home_title": {
+  "en": "Aleksander Laketa — AI integrations",
+  "sl": "Aleksander Laketa — Integracije umetne inteligence"
+ },
+ "home_desc": {
+  "en": "I’m Aleks. I help businesses connect AI to their email, CRM and internal tools.",
+  "sl": "Sem Aleks. Podjetjem pomagam povezati umetno inteligenco z e-pošto, CRM-jem in internimi orodji."
+ },
+ "h1": {
+  "en": "AI integrations for the tools you <i>already use</i>",
+  "sl": "Umetna inteligenca v orodjih, ki jih <i>že uporabljaš</i>"
+ },
+ "lead": {
+  "en": "I’m Aleks. I help businesses connect AI to their email, CRM and internal tools. If your team keeps copying the same information from one place to another, show me how you do it today.",
+  "sl": "Sem Aleks. Podjetjem pomagam povezati umetno inteligenco z e-pošto, CRM-jem in internimi orodji. Če v ekipi kar naprej prepisujete iste podatke iz enega programa v drugega, mi pokaži, kako to počnete danes."
+ },
+ "cta": {
+  "en": "Book a 15-minute call",
+  "sl": "Rezerviraj 15-minutni klic"
+ },
+ "cta2": {
+  "en": "Explore my experiments",
+  "sl": "Oglej si poskuse"
+ },
+ "ex_h": {
+  "en": "Should this order go straight into your CRM?",
+  "sl": "Bi to naročilo poslal naravnost v CRM?"
+ },
+ "ex_1": {
+  "en": "Imagine an order arrives by email. It says “same as last time”, but the customer has changed the delivery address. Which details would you let an assistant fill in? Which would you want someone to check?",
+  "sl": "Predstavljaj si, da po e-pošti dobiš naročilo. Piše »enako kot zadnjič«, naslov za dostavo pa je drug. Katere podatke bi prepustil pomočniku in katere bi raje preveril sam?"
+ },
+ "ex_2": {
+  "en": "I’d start by watching how your team handles one order. We could test an assistant that drafts the entry, flags the address change and waits for approval. Then we’d compare the time and corrections with doing it by hand. If you only get three orders a week, a saved reply might be enough.",
+  "sl": "Najprej bi pogledal, kako v ekipi obdelate eno naročilo. Lahko bi preizkusili pomočnika, ki pripravi osnutek vnosa, opozori na spremembo naslova in počaka na potrditev. Potem bi primerjali porabljeni čas in število popravkov z ročnim vnosom. Če dobite le tri naročila na teden, je morda dovolj že predloga za odgovor."
+ },
+ "ex_note": {
+  "en": "This is an invented example.",
+  "sl": "Ta primer sem si izmislil."
+ },
+ "s1_h": {
+  "en": "The order arrives",
+  "sl": "Dobiš naročilo"
+ },
+ "s1_quote": {
+  "en": "“Same as last time, please. We’ve moved, so send it to the new address below.”",
+  "sl": "»Enako kot zadnjič, prosim. Preselili smo se, zato nam naročilo pošljite na novi naslov, ki je napisan spodaj.«"
+ },
+ "s2_h": {
+  "en": "The assistant drafts the entry",
+  "sl": "Pomočnik pripravi osnutek vnosa"
+ },
+ "s2_k1": {
+  "en": "Customer",
+  "sl": "Stranka"
+ },
+ "s2_v1": {
+  "en": "found from the email",
+  "sl": "prepoznana po e-pošti"
+ },
+ "s2_k2": {
+  "en": "Order",
+  "sl": "Naročilo"
+ },
+ "s2_v2": {
+  "en": "copied from last time",
+  "sl": "prepisano iz prejšnjega naročila"
+ },
+ "s2_k3": {
+  "en": "Address",
+  "sl": "Naslov"
+ },
+ "s2_v3": {
+  "en": "changed, please check",
+  "sl": "spremenjen, preveri ga"
+ },
+ "s2_wait": {
+  "en": "It waits for approval.",
+  "sl": "Počaka na potrditev."
+ },
+ "s3_h": {
+  "en": "Someone on your team checks it",
+  "sl": "Nekdo iz tvoje ekipe preveri vnos"
+ },
+ "s3_p": {
+  "en": "They look at the new address, and only then does the order go into the CRM.",
+  "sl": "Pogleda, ali je novi naslov pravi, in šele potem gre naročilo v CRM."
+ },
+ "ex_more": {
+  "en": "I can also help with internal assistants that search approved documents, connections between apps, and repetitive admin.",
+  "sl": "Pomagam ti lahko tudi pri internih pomočnikih, ki iščejo po odobrenih dokumentih, pri povezovanju aplikacij in pri administrativnih opravilih, ki se kar naprej ponavljajo."
+ },
+ "about_full": {
+  "en": "I’m Aleksander Laketa, based near Nova Gorica in Slovenia. I’ve worked on production infrastructure and taught most of a day-long Kubernetes workshop for 30 people in Hamburg. When a new AI tool comes out, I like giving it a job where I can check the answer.",
+  "sl": "Sem Aleksander Laketa iz okolice Nove Gorice. Delal sem s produkcijsko infrastrukturo in v Hamburgu vodil večji del celodnevne delavnice o Kubernetesu za 30 udeležencev. Ko izide novo orodje z umetno inteligenco, mu rad dam nalogo, pri kateri lahko preverim rezultat."
+ },
+ "photo_alt": {
+  "en": "Aleks mid-sentence behind a laptop at the workshop, one hand raised, wearing a black sweater and a headset microphone.",
+  "sl": "Aleks na delavnici govori za prenosnikom in ima eno roko dvignjeno. Oblečen je v črn pulover in nosi naglavni mikrofon."
+ },
+ "photo_cap": {
+  "en": "Hamburg, September 2026",
+  "sl": "Hamburg, september 2026"
+ },
+ "exp_h": {
+  "en": "Let’s <i>find out.</i>",
+  "sl": "Pa <i>poglejmo.</i>"
+ },
+ "office_t": {
+  "en": "140 correct invoices. Why did the AI office say it was stuck?",
+  "sl": "140 pravilnih računov. Zakaj je pisarna z umetno inteligenco sporočila, da je obtičala?"
+ },
+ "office_s": {
+  "en": "A simulated office got every invoice check right and still reported a “systemic impasse”. The reason was in how I’d set it up.",
+  "sl": "V simulaciji je pisarna pravilno preverila vse račune, pa je vseeno sporočila, da je prišlo do »sistemskega zastoja«. Razlog je bil v tem, kako sem zastavil poskus."
+ },
+ "office_l": {
+  "en": "See what went wrong",
+  "sl": "Poglej, kje se je zataknilo"
+ },
+ "bread_t": {
+  "en": "I sold bread against three AIs.",
+  "sl": "Pri prodaji kruha sem tekmoval s tremi modeli umetne inteligence."
+ },
+ "bread_s": {
+  "en": "Five days in a simulated market. We announced prices, then set the real ones in secret. I finished third.",
+  "sl": "Pet dni smo prodajali kruh na simulirani tržnici. Najprej smo napovedali cene, potem pa na skrivaj določili dejanske. Končal sem na tretjem mestu."
+ },
+ "bread_l": {
+  "en": "How it worked",
+  "sl": "Kako je potekal poskus"
+ },
+ "bread_third": {
+  "en": "Four loaves in a row. The third one is mine.",
+  "sl": "V vrsti so štirje hlebci. Tretji je moj."
+ },
+ "game_l": {
+  "en": "How much would you bake?",
+  "sl": "Koliko kruha bi spekel?"
+ },
+ "tool_t": {
+  "en": "The tool I stopped building",
+  "sl": "Orodje, ki sem ga nehal razvijati"
+ },
+ "tool_s": {
+  "en": "The AI could already read the logs directly.",
+  "sl": "Umetna inteligenca je že znala sama brati dnevnike."
+ },
+ "all_l": {
+  "en": "All experiments",
+  "sl": "Vsi poskusi"
+ },
+ "close_h": {
+  "en": "What does your team keep doing <i>by hand?</i>",
+  "sl": "Kaj v ekipi še vedno delate <i>ročno?</i>"
+ },
+ "close_p": {
+  "en": "Bring one example to a 15-minute call. We’ll talk through where the time goes and whether anything is worth automating.",
+  "sl": "Na 15-minutnem klicu mi pokaži en primer. Skupaj bova pogledala, kje izgubljate čas in kaj se splača avtomatizirati."
+ },
+ "close_mail": {
+  "en": "Or write to me at",
+  "sl": "Lahko mi tudi pišeš na"
+ },
+ "credits": {
+  "en": "Pictures: the Flammarion engraving, 1888; a pastry kitchen by Bénard; fishermen from the Wellcome Collection; bread from Pompeii, 1868; the man with the hourglass by C. G. Schultze, 1770, Wellcome Collection; the Solkan bridge by Ludwig Michalek, about 1905. Photo: iamtu.gallery.",
+  "sl": "Na slikah so Flammarionova gravura iz leta 1888, Bénardova upodobitev slaščičarske kuhinje, ribiča iz zbirke Wellcome Collection, kruh iz Pompejev iz leta 1868, mož s peščeno uro, ki ga je leta 1770 upodobil C. G. Schultze (Wellcome Collection), in solkanski most, ki ga je okoli leta 1905 upodobil Ludwig Michalek. Fotografija je delo iamtu.gallery."
+ },
+ "arch_title": {
+  "en": "Experiments — Aleksander Laketa",
+  "sl": "Poskusi — Aleksander Laketa"
+ },
+ "arch_desc": {
+  "en": "Things I tried with AI and what happened, including the ones that didn’t work out.",
+  "sl": "Kaj sem preizkusil z umetno inteligenco in kako se je izšlo, tudi takrat, ko mi ni uspelo."
+ },
+ "arch_p": {
+  "en": "I’m Aleks. I try things with AI and write down what happened, including when it doesn’t work out.",
+  "sl": "Sem Aleks. Z umetno inteligenco preizkušam različne stvari in si zapišem, kaj se je zgodilo, tudi ko mi kaj ne uspe."
+ },
+ "tool_p1": {
+  "en": "I asked Claude to write me a tool that reads computer logs, because no person should have to. It wrote the whole thing in four minutes, and on neat examples it worked.",
+  "sl": "Claude sem prosil, naj mi napiše orodje za branje računalniških dnevnikov, ker tega res ne bi smel nihče brati na roke. V štirih minutah je napisal celo orodje in na lepo urejenih primerih je delovalo."
+ },
+ "tool_p2": {
+  "en": "Then I realised I’d built a wrapper around an AI that could already read the logs directly. There was nothing left for my tool to do, so I stopped building it.",
+  "sl": "Potem sem ugotovil, da sem naredil le vmesnik za umetno inteligenco, ki je že sama znala brati dnevnike. Za moje orodje ni ostalo nič dela, zato sem ga nehal razvijati."
+ },
+ "tool_alt": {
+  "en": "An engraving from 1770 of a tired old man sitting with his hands folded, next to an hourglass and a skull.",
+  "sl": "Na gravuri iz leta 1770 utrujen starec sedi s sklenjenimi rokami. Ob njem sta peščena ura in lobanja."
+ },
+ "boat_t": {
+  "en": "The AI told me to check a part my engine doesn’t have",
+  "sl": "Umetna inteligenca mi je svetovala, naj preverim del, ki ga moj motor sploh nima"
+ },
+ "boat_p1": {
+  "en": "On holiday in August, our boat engine kept dying. The AI sent me looking for a part that engine doesn’t even have. The useful clue was one we could see ourselves. With the cover off, the engine ran fine. With the cover on, it died again.",
+  "sl": "Avgusta na dopustu nam je motor na čolnu kar naprej ugašal. Umetna inteligenca me je poslala iskat del, ki ga ta motor sploh nima. Tisto, kar nam je pomagalo najti vzrok, smo opazili sami. Brez pokrova je motor delal brez težav. Ko smo pokrov namestili nazaj, je spet ugasnil."
+ },
+ "boat_p2": {
+  "en": "There was a hole in the metal that holds the engine, so under the cover it was breathing its own exhaust. At home we’d tested it on a garden hose, with the exhaust out in the open air, and it ran beautifully. We patched the hole with epoxy and a piece of aluminium and left it overnight.",
+  "sl": "V kovinskem nosilcu motorja je bila luknja, zato je motor pod pokrovom vsesaval lastne izpušne pline. Doma smo ga preizkusili z vrtno cevjo. Izpušni plini so uhajali naravnost na prosto in motor je delal kot ura. Luknjo smo zakrpali z epoksidno smolo in kosom aluminija ter pustili, da se je vse skupaj čez noč strdilo."
+ },
+ "boat_p3": {
+  "en": "It was one engine on one holiday, so I wouldn’t make a rule about AI out of it.",
+  "sl": "To se nam je zgodilo z enim motorjem na enem dopustu, zato iz tega ne bi delal splošnih sklepov o umetni inteligenci."
+ },
+ "boat_alt": {
+  "en": "An old engraving of two unimpressed fishermen in a small boat on a rough sea. One rows, the other is holding a lobster.",
+  "sl": "Na stari gravuri sta v majhnem čolnu na razburkanem morju dva ribiča, ki nista videti ravno navdušena. Eden vesla, drugi drži jastoga."
+ },
+ "bridge_tag": {
+  "en": "Planned. No results yet.",
+  "sl": "Načrt imam, rezultatov še ne."
+ },
+ "bridge_t": {
+  "en": "How fast could I bring it all <i>back?</i>",
+  "sl": "Kako hitro bi lahko vse skupaj <i>spet zagnal?</i>"
+ },
+ "bridge_p1": {
+  "en": "For my diploma I’m going to switch off a whole cloud region with everything running in it, and time how long it takes me to bring it back. The plan is written. I haven’t switched anything off yet.",
+  "sl": "Za diplomsko nalogo bom izklopil celo regijo v oblaku z vsem, kar v njej teče, in izmeril, koliko časa potrebujem, da vse skupaj spet zaženem. Načrt sem že napisal. Izklopil nisem še ničesar."
+ },
+ "bridge_p2": {
+  "en": "There’s a railway bridge near my home, in Solkan, that people had to bring back too. In August 1916 the arch was blown up. By May 1918 there was a steel crossing in its place. The stone arch came back in 1927.",
+  "sl": "Blizu mojega doma, v Solkanu, je železniški most, ki ga je bilo tudi treba obnoviti. Avgusta 1916 so lok razstrelili. Do maja 1918 je na njegovem mestu že stala jeklena konstrukcija. Kamniti lok so znova zgradili leta 1927."
+ },
+ "bridge_alt": {
+  "en": "An etching of the Solkan railway bridge going up in 1904 and 1905: a huge stone arch held by timber scaffolding over the river, with tiny workers all over it.",
+  "sl": "Jedkanica prikazuje gradnjo solkanskega železniškega mostu v letih 1904 in 1905. Nad reko lesen oder podpira ogromen kamnit lok, po vsem odru pa se vidijo drobcene postave delavcev."
+ },
+ "oven_t": {
+  "en": "Out of the oven",
+  "sl": "Iz peči"
+ },
+ "oven_s": {
+  "en": "This was the opening of my old website. Keep scrolling and you’ll see where the world was the whole time.",
+  "sl": "Tako se je začela moja stara spletna stran. Pomakni se še malo navzdol in videl boš, kje je bil svet ves ta čas."
+ },
+ "oven_end": {
+  "en": "So that’s how it’s <i>made.</i>",
+  "sl": "A tako se to <i>naredi.</i>"
+ },
+ "oven_alt": {
+  "en": "The whole engraved world is a round loaf in the oven of an old bakery kitchen.",
+  "sl": "Ves svet z gravure je pravzaprav okrogel hlebec v peči stare pekarne."
+ },
+ "back": {
+  "en": "All experiments",
+  "sl": "Vsi poskusi"
+ },
+ "by": {
+  "en": "By Aleksander Laketa. I help businesses connect AI to the tools they already use.",
+  "sl": "Napisal Aleksander Laketa. Podjetjem pomagam povezati umetno inteligenco z orodji, ki jih že uporabljajo."
+ },
+ "office_lead": {
+  "en": "One simulated office got all 140 invoice checks right. It still reported a “systemic impasse”. Every agent had been given different invoices, and I hadn’t told them.",
+  "sl": "V eni od simuliranih pisarn so pravilno preverili vseh 140 računov. Kljub temu so sporočili, da je prišlo do »sistemskega zastoja«. Vsakemu agentu sem dal druge račune, pa jim tega nisem povedal."
+ },
+ "office_a": {
+  "en": "invoice checks were right",
+  "sl": "računov so pravilno preverili"
+ },
+ "office_b": {
+  "en": "is what the office reported anyway",
+  "sl": "so kljub temu sporočili iz pisarne"
+ },
+ "office_q": {
+  "en": "“systemic impasse”",
+  "sl": "»sistemski zastoj«"
+ },
+ "office_h1": {
+  "en": "How can everyone be right and still disagree?",
+  "sl": "Kako imajo lahko vsi prav, pa se vseeno ne strinjajo?"
+ },
+ "office_p1": {
+  "en": "Imagine two people checking orders. One finds a mistake in line three, the other in line five. If they think they’re looking at the same order, one of them must be wrong. If they’re looking at two different orders, they can both be right.",
+  "sl": "Predstavljaj si, da dva človeka preverjata naročila. Eden najde napako v tretji vrstici, drugi v peti. Če mislita, da gledata isto naročilo, se mora eden od njiju motiti. Če gledata dve različni naročili, imata lahko oba prav."
+ },
+ "office_p2": {
+  "en": "That’s what happened to the ten agents. Each one checked its own invoices correctly. When they compared answers, the correct answers looked like contradictions. By shift 13 they were reporting that the office was stuck.",
+  "sl": "Prav to se je zgodilo desetim agentom. Vsak je pravilno preveril svoje račune. Ko so primerjali odgovore, je bilo videti, kot da si pravilni odgovori nasprotujejo. V 13. izmeni so že poročali, da je pisarna obtičala."
+ },
+ "office_h2": {
+  "en": "How I set it up",
+  "sl": "Kako sem zastavil poskus"
+ },
+ "office_p3": {
+  "en": "I ran four simulated offices with ten agents in each. They worked 14 shifts, with three turns per shift. The office in this story ran on DeepSeek.",
+  "sl": "Simuliral sem štiri pisarne s po desetimi agenti. Delali so 14 izmen in v vsaki je vsak agent trikrat prišel na vrsto. Pisarna, o kateri pišem, je uporabljala model DeepSeek."
+ },
+ "office_p4": {
+  "en": "The offices didn’t all connect to their models through the same interface, and I ran each one once. So this can’t tell you which model is better. It shows what one missing piece of information did to one office.",
+  "sl": "Pisarne se s svojimi modeli niso vse povezovale prek istega vmesnika, simulacijo vsake pisarne pa sem zagnal samo enkrat. Iz tega torej ne moreš sklepati, kateri model je boljši. Vidiš pa lahko, kaj se je zgodilo v eni pisarni, ker je agentom manjkal en sam podatek."
+ },
+ "office_end": {
+  "en": "Before an assistant flags a disagreement, can it tell whether both people are looking at the same order?",
+  "sl": "Ali lahko pomočnik, preden opozori, da se dva človeka ne strinjata, ugotovi, ali sploh gledata isto naročilo?"
+ },
+ "office_alt": {
+  "en": "An engraving of a crowded old pastry kitchen where every cook is busy with something different.",
+  "sl": "Gravura prikazuje staro slaščičarsko kuhinjo, polno ljudi, kjer ima vsak kuhar opravka z nečim drugim."
+ },
+ "bread_p1": {
+  "en": "There were four stalls on one street: mine and three run by AI models. Every morning we told each other what we were going to charge. Then each of us set the real price in secret.",
+  "sl": "Na isti ulici smo imeli štiri stojnice. Eno sem vodil jaz, preostale tri pa trije modeli umetne inteligence. Vsako jutro smo si povedali, koliko bomo računali za kruh. Potem je vsak zase na skrivaj določil dejansko ceno."
+ },
+ "bread_p2": {
+  "en": "After five days I was third out of four.",
+  "sl": "Po petih dneh sem bil med štirimi prodajalci tretji."
+ },
+ "bread_sub": {
+  "en": "Longer stories will go on my Substack.",
+  "sl": "Daljše zgodbe bom objavljal na svojem Substacku."
+ },
+ "game_p": {
+  "en": "This is a smaller game about one decision, and it doesn’t replay the week above. You don’t set the price here. You only choose how much to bake. A loaf costs €1 to make and sells for €2. Between 20 and 100 people come by, and each buys one loaf. Whatever’s left gets thrown away.",
+  "sl": "V tejle manjši igri se odločaš samo o eni stvari. Tistega tedna, ki sem ga opisal zgoraj, tu ne boš odigral še enkrat. Cene ne določaš sam. Izbereš samo, koliko kruha boš spekel. Peka enega hlebca te stane 1 €, prodaš pa ga za 2 €. Mimo pride od 20 do 100 ljudi in vsak kupi en hlebec. Kar ostane, zavržeš."
+ },
+ "g_label": {
+  "en": "Loaves to bake",
+  "sl": "Število hlebcev"
+ },
+ "g_open": {
+  "en": "Open the stall",
+  "sl": "Odpri stojnico"
+ },
+ "g_busy": {
+  "en": "The stall is open",
+  "sl": "Stojnica je odprta"
+ },
+ "g_again": {
+  "en": "Try another day",
+  "sl": "Poskusi še en dan"
+ },
+ "g_start": {
+  "en": "Starting cash",
+  "sl": "Denar na začetku dneva"
+ },
+ "g_cost": {
+  "en": "Baking cost",
+  "sl": "Stroški peke"
+ },
+ "g_sales": {
+  "en": "Sales",
+  "sl": "Prihodki od prodaje"
+ },
+ "g_left": {
+  "en": "Left over",
+  "sl": "Preostali kruh"
+ },
+ "g_profit": {
+  "en": "Profit",
+  "sl": "Dobiček"
+ },
+ "g_loss": {
+  "en": "Loss",
+  "sl": "Izguba"
+ },
+ "g_close": {
+  "en": "Closing cash",
+  "sl": "Denar ob koncu dneva"
+ },
+ "g_example": {
+  "en": "One example day: you bake 80 loaves and 72 people come.",
+  "sl": "Recimo, da en dan spečeš 80 hlebcev in pride 72 ljudi."
+ },
+ "g_nojs": {
+  "en": "The game needs JavaScript. The example below shows how a day is counted.",
+  "sl": "Za igro potrebuješ JavaScript. Spodaj si lahko na primeru ogledaš, kako se izračuna izkupiček enega dne."
+ },
+ "g_r_empty": {
+  "en": "{crowd} people came and found an empty table.",
+  "sl": "Prišlo je {crowd} ljudi, na mizi pa ni bilo ničesar."
+ },
+ "g_r_left": {
+  "en": "{crowd} people came. You threw away {left}.",
+  "sl": "Prišlo je {crowd} ljudi. Kruha je ostalo preveč: {left}."
+ },
+ "g_r_short": {
+  "en": "{crowd} people came. {missed} went home without bread.",
+  "sl": "Prišlo je {crowd} ljudi. Toliko jih je šlo domov brez kruha: {missed}."
+ },
+ "g_r_exact": {
+  "en": "{crowd} people came and you had exactly enough bread.",
+  "sl": "Prišlo je {crowd} ljudi in kruha je bilo ravno dovolj."
+ },
+ "office_desc": {
+  "en": "A simulated AI office got all 140 invoice checks right and still reported that it was stuck. Here’s why.",
+  "sl": "V simulirani pisarni z umetno inteligenco so pravilno preverili vseh 140 računov, pa so vseeno sporočili, da so obtičali. Poglej, zakaj."
+ },
+ "bread_desc": {
+  "en": "Five days in a simulated bread market against three AIs, and a small game about how much to bake.",
+  "sl": "Pet dni sem na simulirani tržnici pri prodaji kruha tekmoval s tremi modeli umetne inteligence. V kratki igri lahko še sam poskusiš, koliko kruha bi spekel."
+ },
+ "nf_t": {
+  "en": "There’s nothing <i>here.</i>",
+  "sl": "Tukaj ni <i>ničesar.</i>"
+ },
+ "nf_p": {
+  "en": "The link may be old, or a letter got lost on the way.",
+  "sl": "Morda je povezava že stara ali pa se je spotoma izgubila kakšna črka."
+ },
+ "nf_l": {
+  "en": "Back to the start",
+  "sl": "Nazaj na začetek"
+ },
+ "og_alt": {
+  "en": "Aleksander Laketa. AI integrations for the tools you already use. A man pushes his head through an engraved sky.",
+  "sl": "Aleksander Laketa. Umetna inteligenca v orodjih, ki jih že uporabljaš. Na gravuri moški moli glavo skozi nebo."
+ }
+}

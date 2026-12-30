@@ -1,0 +1,11 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs';
+const src = fs.readFileSync(new URL('../assets/site/bread-math.js', import.meta.url), 'utf8');
+const { day, loaves, euro } = await import('data:text/javascript,' + encodeURIComponent(src));
+test('the worked example: 80 baked, 72 sold', () => { const d = day(80, 72); assert.deepEqual([d.start, d.cost, d.sales, d.left, d.profit, d.close], [200, 80, 144, 8, 64, 264]); });
+test('nobody comes', () => { const d = day(50, 0); assert.deepEqual([d.sold, d.left, d.profit, d.close], [0, 50, -50, 150]); });
+test('nothing baked, lower end of the slider', () => { const d = day(0, 60); assert.deepEqual([d.cost, d.sales, d.missed, d.profit, d.close], [0, 0, 60, 0, 200]); });
+test('everything baked, upper end of the slider', () => { const d = day(200, 100); assert.deepEqual([d.cost, d.sales, d.left, d.profit, d.close], [200, 200, 100, 0, 200]); });
+test('out of range is held to 0-200', () => { assert.equal(day(999, 10).baked, 200); assert.equal(day(-5, 10).baked, 0); });
+test('the money always adds up', () => { for (let b = 0; b <= 200; b++) for (let c = 0; c <= 100; c++) { const d = day(b, c); assert.equal(d.close, d.start + d.profit); assert.equal(d.sold + d.left, d.baked); assert.equal(d.sold + d.missed, c); assert.ok(d.close >= 0); } });
+test('loaves in both languages', () => { assert.deepEqual([1, 2, 3, 5, 101, 102, 104, 111, 0].map((n) => loaves(n, 'sl')), ['1 hlebec', '2 hlebca', '3 hlebci', '5 hlebcev', '101 hlebec', '102 hlebca', '104 hlebci', '111 hlebcev', '0 hlebcev']); assert.equal(loaves(1, 'en'), '1 loaf'); });
+test('euros', () => { assert.equal(euro(-5, 'sl'), '−5 €'); assert.equal(euro(264, 'en'), '€264'); });

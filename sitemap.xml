@@ -1,59 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://alekslaketa.com/sl/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="sl" href="https://alekslaketa.com/sl/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alekslaketa.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alekslaketa.com/en/"/>
-  </url>
-  <url>
     <loc>https://alekslaketa.com/en/</loc>
-    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="sl" href="https://alekslaketa.com/sl/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://alekslaketa.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://alekslaketa.com/en/"/>
   </url>
   <url>
-    <loc>https://alekslaketa.com/sl/obrtniki/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="sl" href="https://alekslaketa.com/sl/obrtniki/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alekslaketa.com/en/obrtniki/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alekslaketa.com/sl/obrtniki/"/>
+    <loc>https://alekslaketa.com/sl/</loc>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://alekslaketa.com/sl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alekslaketa.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alekslaketa.com/en/"/>
   </url>
   <url>
-    <loc>https://alekslaketa.com/en/obrtniki/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="sl" href="https://alekslaketa.com/sl/obrtniki/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alekslaketa.com/en/obrtniki/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alekslaketa.com/sl/obrtniki/"/>
+    <loc>https://alekslaketa.com/en/experiments/</loc>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://alekslaketa.com/sl/poskusi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alekslaketa.com/en/experiments/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alekslaketa.com/en/experiments/"/>
   </url>
   <url>
-    <loc>https://alekslaketa.com/sl/saloni/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="sl" href="https://alekslaketa.com/sl/saloni/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alekslaketa.com/en/saloni/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alekslaketa.com/sl/saloni/"/>
+    <loc>https://alekslaketa.com/sl/poskusi/</loc>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://alekslaketa.com/sl/poskusi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alekslaketa.com/en/experiments/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alekslaketa.com/en/experiments/"/>
   </url>
   <url>
-    <loc>https://alekslaketa.com/en/saloni/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="sl" href="https://alekslaketa.com/sl/saloni/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alekslaketa.com/en/saloni/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alekslaketa.com/sl/saloni/"/>
+    <loc>https://alekslaketa.com/en/experiments/ai-office/</loc>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://alekslaketa.com/sl/poskusi/pisarna/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alekslaketa.com/en/experiments/ai-office/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alekslaketa.com/en/experiments/ai-office/"/>
   </url>
   <url>
-    <loc>https://alekslaketa.com/sl/trgovine/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="sl" href="https://alekslaketa.com/sl/trgovine/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alekslaketa.com/en/trgovine/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alekslaketa.com/sl/trgovine/"/>
+    <loc>https://alekslaketa.com/sl/poskusi/pisarna/</loc>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://alekslaketa.com/sl/poskusi/pisarna/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alekslaketa.com/en/experiments/ai-office/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alekslaketa.com/en/experiments/ai-office/"/>
   </url>
   <url>
-    <loc>https://alekslaketa.com/en/trgovine/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="sl" href="https://alekslaketa.com/sl/trgovine/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alekslaketa.com/en/trgovine/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alekslaketa.com/sl/trgovine/"/>
+    <loc>https://alekslaketa.com/en/experiments/bread/</loc>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://alekslaketa.com/sl/poskusi/kruh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alekslaketa.com/en/experiments/bread/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alekslaketa.com/en/experiments/bread/"/>
+  </url>
+  <url>
+    <loc>https://alekslaketa.com/sl/poskusi/kruh/</loc>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://alekslaketa.com/sl/poskusi/kruh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alekslaketa.com/en/experiments/bread/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alekslaketa.com/en/experiments/bread/"/>
+  </url>
+  <url>
+    <loc>https://alekslaketa.com/en/experiments/out-of-the-oven/</loc>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://alekslaketa.com/sl/poskusi/iz-pecice/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alekslaketa.com/en/experiments/out-of-the-oven/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alekslaketa.com/en/experiments/out-of-the-oven/"/>
+  </url>
+  <url>
+    <loc>https://alekslaketa.com/sl/poskusi/iz-pecice/</loc>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://alekslaketa.com/sl/poskusi/iz-pecice/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alekslaketa.com/en/experiments/out-of-the-oven/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alekslaketa.com/en/experiments/out-of-the-oven/"/>
   </url>
 </urlset>

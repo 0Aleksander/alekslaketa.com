@@ -7,7 +7,7 @@
 import { createStage, drive, opening, shards, clamp, lerp, range, smooth, COBALT, CREAM, BLACK } from './engine.js';
 
 const $ = (s) => document.querySelector(s);
-const section = $('.sky'), canvas = $('canvas'), words = $('.words'), h1 = $('h1'), end = $('.end');
+const section = $('.pull'), canvas = $('.pin canvas'), words = $('.words'), h1 = $('.line'), end = $('.endline');
 const pieces = [...document.querySelectorAll('.pieces img')];
 const piecesBox = $('.pieces');
 const fallback = () => document.documentElement.classList.add('flat');
