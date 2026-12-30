@@ -105,7 +105,7 @@ async function start() {
     // The opening words leave with the scroll; the loose pieces of sky fall towards the universe.
     const away = range(s, 0.1, 0.55);
     say.style.transform = `translate3d(0,${-away * H * 0.12}px,0)`; say.style.opacity = String(1 - smooth(away)); say.style.visibility = away >= 1 ? 'hidden' : '';
-    shards.forEach((e, i) => { const f = Math.pow(g, 1.5 + i * 0.5), up = -Math.min(s, 1.4) * H * (0.1 + 0.09 * i);
+    shards.forEach((e, i) => { const f = Math.pow(g, 1.5 + i * 0.5), up = -Math.min(s, 1.4) * H * [0.02, 0.19, 0.06][i];
       e.style.transform = `translate3d(${c.x + (e.c[0] - x0) * f - e.c[0]}px,${c.y + (e.c[1] - y0) * f - e.c[1] + up}px,0) scale(${f}) rotate(${(1 - g) * 70 + s * 14 * (i + 1)}deg)`; e.style.opacity = String(range(f, 0.35, 0.7)); });
     caps.forEach((e, i) => { const [a, b, y, q] = WORDS[i], v = smooth(range(s, a, b)), out = smooth(range(s, y, q));
       e.style.opacity = String(v * (1 - out)); e.style.visibility = v * (1 - out) > 0.002 ? 'visible' : 'hidden'; e.style.transform = `translate3d(0,${(1 - v) * 46 - out * 34}px,0)`; });
