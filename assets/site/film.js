@@ -15,13 +15,15 @@ const JOBS = [                                           // where the disc stops
   { x: 300, y: 860, r: 350, at: 0.22, words: 'right' },
   { x: 1590, y: 450, r: 310, at: 0.72, words: 'left' },
   { x: 2130, y: 880, r: 400, at: 0.71, words: 'left' },
-  { x: 3215, y: 1230, r: 180, at: 0.8, words: 'left', none: true },
+  { x: 3150, y: 1250, r: 230, at: 0.76, words: 'left', none: true },
 ];
+// The same plate redrawn sharper around each stop: file, left, top, width, height on the plate.
+const CLOSE = [['close-1', 0, 330, 1010, 1100], ['close-2', 1130, 0, 980, 930], ['close-3', 1550, 330, 1200, 1100], ['close-4', 2620, 840, 762, 875]];
 // When things happen, in screens. Each caption: in from, in to, out from, out to.
 const PULL = [1.25, 2.75];
 const MOVE = [[3.45, 4.0], [4.75, 5.3], [6.05, 6.6], [7.35, 7.95]];
 const WORDS = [[0.62, 0.85, 1.3, 1.5], [2.55, 2.75, 3.4, 3.55], [3.9, 4.05, 4.72, 4.85], [5.2, 5.35, 6.02, 6.15], [6.5, 6.65, 7.32, 7.45], [7.8, 7.95, 99, 100]];
-const LENGTH = 8.7;
+const LENGTH = 8.2;
 
 const inOut = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
 const mixLog = (a, b, t) => a * Math.pow(b / a, t);
@@ -50,7 +52,7 @@ async function start() {
   // The kitchen as a whole: drawn across the width, with room above it for the words.
   const whole = () => { const y = tall ? Math.max(H * 0.4, under + 18) : Math.max(H * 0.3, under + 18), K = tall ? Math.max((H - y) / 1600, W / 1500) : Math.max(W / PW, (H - y) / PH); return { K, x: tall ? clamp(W * 0.36 - OVEN.x * K, W - PW * K, 0) : (W - PW * K) * 0.25, y }; };
   const close = (j) => {
-    const rad = tall ? Math.min(W * 0.43, H * 0.215) : Math.min(H * 0.36, W * 0.225), K = Math.max(rad / (tall && j.none ? 165 : j.r), tall ? 0 : W * 0.62 / PW);
+    const rad = tall ? Math.min(W * 0.43, H * 0.215) : Math.min(H * 0.36, W * 0.225), K = Math.max(rad / (tall && j.none ? 215 : j.r), tall ? 0 : W * 0.62 / PW);
     const sx = tall ? W * 0.5 : W * j.at, sy = tall ? bar + rad + H * 0.025 : bar + (H - bar) * 0.5;
     return { K, x: clamp(sx - j.x * K, W - PW * K, 0), y: clamp(sy - j.y * K, H * (tall ? 0.6 : 1) - PH * K, bar) };
   };
@@ -95,7 +97,7 @@ async function start() {
       const nudge = was || d > 0 ? d * 0.3 * j.r * cam.K : 0;
       const disc = { x: cam.x + lerp(a.x, j.x, d) * cam.K + px * nudge, y: cam.y + lerp(a.y, j.y, d) * cam.K + py * nudge, r: lerp(a.r, j.r, d) * cam.K * gone };
       if (disc.r > 1) {
-        stage.flat(world, CREAM, disc); stage.draw(room, { x: cam.x, y: cam.y, k: cam.K, ink: COBALT, paper: CREAM, circle: disc });
+        stage.flat(world, CREAM, disc); stage.draw(room, { x: cam.x, y: cam.y, k: cam.K, ink: COBALT, paper: CREAM, circle: disc }); sharpen(cam, { ink: COBALT, circle: disc });
         const left = was ? 0 : 1 - range(m, 0, 0.3);     // the universe, on its way out of the disc
         if (left > 0) { const kk = disc.r / R; if (left === 1) stage.flat(world, COBALT, disc); stage.draw(world, { x: disc.x - CX * kk, y: disc.y - CY * kk, k: kk, ink: COBALT, paper: CREAM, circle: disc, fade: left }); }
         stage.ring(world, COBALT, disc, left === 1 ? Math.max(1, 9 * k1) : Math.max(2, disc.r * 0.018));
@@ -114,6 +116,11 @@ async function start() {
   function kitchen(cam, bare) {
     stage.draw(room, { x: cam.x, y: cam.y, k: cam.K, ink: BLACK, paper: CREAM, bare });
     const f = range(cam.K, 0.95, 1.5); if (f > 0) stage.draw(oven, { x: cam.x + 250 * cam.K, y: cam.y + 540 * cam.K, k: cam.K, ink: BLACK, paper: CREAM, fade: f, bare });
+    sharpen(cam, { ink: BLACK, bare });
+  }
+  function sharpen(cam, how) {
+    const f = range(cam.K * Math.min(2, devicePixelRatio || 1), 0.62, 0.8); if (f <= 0) return;
+    for (const c of CLOSE) if (c.plate) stage.draw(c.plate, { x: cam.x + c[1] * cam.K, y: cam.y + c[2] * cam.K, k: cam.K, paper: CREAM, fade: f, ...how });
   }
 
   let s = 0, raf = 0, then = 0, dirty = true;
@@ -136,8 +143,10 @@ async function start() {
   addEventListener('scroll', ask, { passive: true }); addEventListener('resize', redraw);
   shape.addEventListener('change', () => loadWorld().then(redraw, flat));
   const small = matchMedia('(max-width: 899px)').matches;
-  [oven, room] = await Promise.all([stage.plate(`${A}oven.webp`, [760, 460]), stage.plate(small ? '/assets/site/room-m.webp' : `${A}room-d.webp`, [3382, PH])]);
+  [oven, room] = await Promise.all([stage.plate(`${A}oven.webp`, [760, 460]), stage.plate(`/assets/site/kitchen-${small ? 'm' : 'd'}.webp`, [3382, PH])]);
   for (const q of [room, oven]) stage.draw(q, { x: 0, y: 0, k: 0.01, ink: COBALT, paper: COBALT });   // warm up the graphics card
   redraw();
+  // Then the close-ups, one at a time so scrolling never waits for them. The dog needs his most.
+  for (const c of small ? [CLOSE[3]] : CLOSE) { try { const p = await stage.plate(`/assets/site/${c[0]}.webp`, [c[3], c[4]]); stage.draw(p, { x: 0, y: 0, k: 0.01, ink: COBALT, paper: COBALT }); c.plate = p; redraw(); } catch { /* the ordinary plate is still there */ } }
 }
 start().catch((err) => { console.error(err); document.documentElement.classList.remove('rolling'); });

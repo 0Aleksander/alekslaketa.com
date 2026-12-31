@@ -37,6 +37,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://alekslaketa.com/en/experiments/ai-office/"/>
   </url>
   <url>
+    <loc>https://alekslaketa.com/en/pictures/</loc>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://alekslaketa.com/sl/slike/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alekslaketa.com/en/pictures/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alekslaketa.com/en/pictures/"/>
+  </url>
+  <url>
+    <loc>https://alekslaketa.com/sl/slike/</loc>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://alekslaketa.com/sl/slike/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alekslaketa.com/en/pictures/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alekslaketa.com/en/pictures/"/>
+  </url>
+  <url>
     <loc>https://alekslaketa.com/en/experiments/bread/</loc>
     <xhtml:link rel="alternate" hreflang="sl" href="https://alekslaketa.com/sl/poskusi/kruh/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://alekslaketa.com/en/experiments/bread/"/>

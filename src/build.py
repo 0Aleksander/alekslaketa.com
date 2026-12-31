@@ -11,6 +11,7 @@ PATHS = {
     'home': {'en': '/en/', 'sl': '/sl/'},
     'archive': {'en': '/en/experiments/', 'sl': '/sl/poskusi/'},
     'office': {'en': '/en/experiments/ai-office/', 'sl': '/sl/poskusi/pisarna/'},
+    'pictures': {'en': '/en/pictures/', 'sl': '/sl/slike/'},
     'bread': {'en': '/en/experiments/bread/', 'sl': '/sl/poskusi/kruh/'},
 }
 MARK = '<svg viewBox="0 0 400 400" fill="currentColor" aria-hidden="true">' + open(os.path.join(ROOT, 'src/mark.txt')).read().strip() + '</svg>'
@@ -23,7 +24,7 @@ class Page:
         self.path, self.other = PATHS[key][lang], PATHS[key][self.o]
 
     # Words like e-pošta and 15-minute stay on one line.
-    def t(self, k): return re.sub(r'(?<![\w-])(e-pošt\w*|15-minut\w*|CRM-\w+|day-long)', r'<span class="nb">\1</span>', T[k][self.l]) if not k.startswith('g_') else T[k][self.l]
+    def t(self, k): return re.sub(r'(?<![\w-])(e-pošt\w*|15-minut\w*|AI-\w+|day-long)', r'<span class="nb">\1</span>', T[k][self.l]) if not k.startswith('g_') else T[k][self.l]
     def plain(self, k): return html.escape(re.sub('<[^>]+>', '', self.t(k)), quote=True)
     def to(self, key, frag=''): return PATHS[key][self.l] + (f'#{frag}' if frag else '')
 
@@ -75,11 +76,11 @@ class Page:
 <a class="name" href="{self.to('home')}">{MARK}<span>Aleksander Laketa</span></a>
 <nav aria-label="{self.t('nav_label')}">
 <a class="wide" href="{self.to('home', 'how')}">{self.t('nav_how')}</a>
-<a class="mid" href="{self.to('archive') if self.key != 'home' else '#experiments'}"{' aria-current="page"' if self.key == 'archive' else ''}>{self.t('nav_exp')}</a>
+<a class="mid" href="{self.to('archive')}"{' aria-current="page"' if self.key == 'archive' else ''}>{self.t('nav_exp')}</a>
 <a class="wide" href="{self.to('home', 'about')}">{self.t('nav_about')}</a>
-{self.lang()}
 <a class="go small" href="{CAL}">{self.t('nav_call')}</a>
 </nav>
+{self.lang()}
 </header>'''
 
     def close(self, art=False):
@@ -94,8 +95,8 @@ class Page:
 </section>
 </main>
 <footer>
-<ul><li><a href="{LI}">LinkedIn</a></li><li><a href="{GH}">GitHub</a></li><li><a href="{SUB}">Substack{' (v angleščini)' if self.l == 'sl' else ''}</a></li><li><a href="{self.to('archive')}">{self.t('nav_exp')}</a></li><li>{self.lang()}</li></ul>
-<p>{self.t('credits')}</p>
+<ul><li><a href="{LI}">LinkedIn</a></li><li><a href="{GH}">GitHub</a></li><li><a href="{SUB}">Substack{' (v angleščini)' if self.l == 'sl' else ''}</a></li><li><a href="{self.to('archive')}">{self.t('nav_exp')}</a></li><li><a href="{self.to('pictures')}">{self.t('pic_nav')}</a></li><li>{self.lang()}</li></ul>
+<p class="giant" aria-hidden="true">Laketa</p>
 </footer>
 </body>
 </html>
@@ -109,9 +110,7 @@ class Page:
         pre = '<link rel="preload" href="/assets/site/sky-m.webp" as="image" media="(max-aspect-ratio: 105/100)">\n<link rel="preload" href="/assets/site/sky-d.webp" as="image" media="(min-aspect-ratio: 105/100)">\n' + f'<link rel="preload" href="{F}pinyon-script-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n<script type="module" src="/assets/site/film.js"></script>\n'
         job = lambda i: f'<div class="cap job j{i}"><img src="/assets/site/job-{i}.webp" width="640" height="640" loading="lazy" alt=""><div><h2>{t(f"j{i}")}</h2><p>{t(f"j{i}p")}</p></div></div>'
         step = lambda i: f'<li><h3>{t(f"w{i}")}</h3><p>{t(f"w{i}p")}</p></li>'
-        def tile(cls, img, w, h, key, href, sub, small=''):
-            src = f'<source media="(max-width: 820px)" srcset="/assets/site/{small}.webp">' if small else ''
-            return f'<article class="{cls}"><picture>{src}<img src="/assets/site/{img}.webp" width="{w}" height="{h}" loading="lazy" alt=""></picture><h3><a href="{href}">{t(key)}</a></h3>{f"<p>{sub}</p>" if sub else ""}</article>'
+        peek = lambda key, img, w, h, q: f'<a href="{key}" aria-label="{self.plain(q)}"><img src="{img}" width="{w}" height="{h}" loading="lazy" alt=""></a>'
         return self.head(t('home_title'), self.plain('home_desc'), pre) + f'''<body class="home">
 {self.top()}
 <main id="main" tabindex="-1">
@@ -123,7 +122,7 @@ class Page:
 <div class="say">
 <h1>{t('h1')}</h1>
 <p>{t('lead')}</p>
-<p class="act"><a class="go" href="{CAL}">{t('cta')}</a><a href="#experiments">{t('cta2')}</a></p>
+<p class="act"><a class="go" href="{CAL}">{t('cta')}</a><a href="{self.to('archive')}">{t('cta2')}</a></p>
 </div>
 <div class="caps">
 <div class="cap f1"><h2>{t('f1')}</h2></div>
@@ -143,21 +142,16 @@ class Page:
 </section>
 
 <section class="about" id="about" aria-labelledby="about-h">
-<figure><img src="/assets/site/aleks-1100.webp" srcset="/assets/site/aleks-640.webp 640w, /assets/site/aleks-1100.webp 1100w" sizes="(max-width: 820px) 100vw, 50vw" width="1100" height="1149" loading="lazy" alt="{self.plain('photo_alt')}"><figcaption>{t('photo_cap')}</figcaption></figure>
+<figure><img src="/assets/site/aleks-wide-1400.webp" srcset="/assets/site/aleks-wide-800.webp 800w, /assets/site/aleks-wide-1400.webp 1400w" sizes="(max-width: 820px) 100vw, 54vw" width="1400" height="1291" loading="lazy" alt="{self.plain('c_me_alt')}"><figcaption>{t('photo_cap')}</figcaption></figure>
 <div><h2 id="about-h">{t('about_h')}</h2><p>{t('about_1')}</p><p>{t('about_2')}</p><p>{t('about_3')}</p></div>
 </section>
 
 <section class="exp" id="experiments" aria-labelledby="exp-h">
-<header><h2 id="exp-h">{t('exp_h')}</h2><p>{t('exp_p')}</p></header>
-<div class="wall">
-{tile('w-office', 'babel', 1100, 1386, 'x_office', self.to('office'), t('office_s'), 'babel-m')}
-<article class="w-bread">{self.loaves()}<h3><a href="{self.to('bread')}">{t('x_bread')}</a></h3><p>{t('x_bread_s')}</p><p class="play"><a href="{self.to('bread', 'game')}">{t('x_game')}</a></p></article>
-{tile('w-boat', 'boat-ink', 1000, 775, 'x_boat', self.to('archive', 'boat'), t('x_boat_s'))}
-{tile('w-tool', 'waiting-ink', 760, 994, 'x_tool', self.to('archive', 'log-tool'), t('tool_s'))}
-</div>
+<div><h2 id="exp-h">{t('exp_h')}</h2><p>{t('exp_home')}</p><p class="act"><a class="go" href="{self.to('archive')}">{t('exp_go')}</a></p></div>
+<div class="peek">{peek(self.to('office'), '/assets/site/babel-m.webp', 640, 806, 'q_office')}{peek(self.to('bread'), '/assets/home/loaf.webp', 280, 260, 'q_bread')}{peek(self.to('archive', 'boat'), '/assets/site/boat-ink.webp', 1000, 775, 'q_boat')}{peek(self.to('archive', 'log-tool'), '/assets/site/waiting-ink.webp', 760, 994, 'q_tool')}</div>
 </section>
 <section class="next"><picture><source media="(max-width: 820px)" srcset="/assets/home/bridge-m.webp"><img src="/assets/home/bridge-d.webp" width="2313" height="1835" loading="lazy" alt="{self.plain('bridge_alt')}"></picture>
-<div><h2><a href="{self.to('archive', 'bridge')}">{t('x_bridge')}</a></h2><p>{t('bridge_tag')}</p><p><a href="{self.to('archive')}">{t('all_l')}</a></p></div></section>
+<div><h2><a href="{self.to('archive', 'bridge')}">{t('x_bridge')}</a></h2><p>{t('bridge_tag')}</p></div></section>
 
 ''' + self.close(True)
 
@@ -174,15 +168,30 @@ class Page:
 
     def archive(self):
         t = self.t
-        pic = lambda n, w, h, alt, m='': f'<picture><source media="(max-width: 820px)" srcset="/assets/home/{n}-m.webp">' + f'<img src="/assets/home/{m or n}.webp" width="{w}" height="{h}" loading="lazy" alt="{self.plain(alt)}"></picture>'
-        return self.sub(t('arch_title'), self.plain('arch_desc'), t('exp_h'), t('arch_p'), back=False) + f'''<div class="two">
-<article><img src="/assets/site/babel.webp" width="1100" height="1386" alt=""><h2><a href="{self.to('office')}">{t('office_t')}</a></h2><p>{t('office_s')}</p><p><a href="{self.to('office')}">{t('office_l')}</a></p></article>
-<article>{self.loaves()}<h2><a href="{self.to('bread')}">{t('bread_t')}</a></h2><p>{t('bread_s')}</p><p class="links"><a href="{self.to('bread')}">{t('bread_l')}</a><a href="{self.to('bread', 'game')}">{t('game_l')}</a></p></article>
-</div>
-<article class="note blue" id="log-tool">{pic('waiting', 1050, 1373, 'tool_alt')}<div><h2>{t('tool_t')}</h2><p>{t('tool_p1')}</p><p>{t('tool_p2')}</p></div></article>
-<article class="note blue flip" id="boat">{pic('boat', 1400, 1085, 'boat_alt')}<div><h2>{t('boat_t')}</h2><p>{t('boat_p1')}</p><p>{t('boat_p2')}</p><p>{t('boat_p3')}</p></div></article>
-<article class="bridge" id="bridge"><div><p class="tag">{t('bridge_tag')}</p><h2>{t('bridge_t')}</h2><p>{t('bridge_p1')}</p><p>{t('bridge_p2')}</p></div>{pic('bridge', 2313, 1835, 'bridge_alt', 'bridge-d')}</article>
-''' + self.close()
+        def row(key, pic, id_='', href='', body=(), more='more'):
+            q = f'<a href="{href}">{t("q_" + key)}</a>' if href else t('q_' + key)
+            tail = f'<p class="go-on" aria-hidden="true">{t("more")}</p>' if href else f'<details><summary>{t(more)}</summary>{"".join(f"<p>{t(b)}</p>" for b in body)}</details>'
+            return f'<article class="ask"{f" id={chr(34)}{id_}{chr(34)}" if id_ else ""}>{pic}<div><h2>{q}</h2><p class="verdict">{t("a_" + key)}</p><p>{t("p_" + key)}</p>{tail}</div></article>\n'
+        img = lambda n, w, h, alt: f'<img src="/assets/site/{n}.webp" width="{w}" height="{h}" loading="lazy" alt="{self.plain(alt)}">'
+        return self.sub(t('arch_title'), self.plain('arch_desc'), t('exp_h'), t('arch_p'), back=False) + '<div class="asks">\n' + (
+            row('office', img('babel', 1100, 1386, 'office_alt'), href=self.to('office'))
+            + row('bread', self.loaves(), href=self.to('bread'))
+            + row('boat', img('boat-ink', 1000, 775, 'boat_alt'), 'boat', body=('boat_p1', 'boat_p2', 'boat_p3'))
+            + row('tool', img('waiting-ink', 760, 994, 'tool_alt'), 'log-tool', body=('tool_p1', 'tool_p2'))
+            + row('bridge', img('bridge-ink', 1100, 873, 'bridge_alt'), 'bridge', body=('bridge_p1', 'bridge_p2'), more='more_plan')
+        ) + '</div>\n' + self.close()
+
+    def pictures(self):
+        t, C, W = self.t, 'https://commons.wikimedia.org/wiki/File:', 'https://wellcomecollection.org/works/'
+        plates = (
+            ('sky', '/assets/site/whole-sky.webp', 900, 754, C + 'Flammarion.jpg'), ('kitchen', '/assets/site/whole-kitchen.webp', 1200, 644, W + 'x4gb84aq'),
+            ('babel', '/assets/site/whole-babel.webp', 900, 1120, C + 'Confusion_of_Tongues_(89393754).jpg'), ('fish', '/assets/site/whole-fishermen.webp', 900, 520, W + 'm9ry2gsw'),
+            ('old', '/assets/site/whole-old-man.webp', 800, 1259, W + 'guaymybm'), ('bridge', '/assets/site/whole-bridge.webp', 900, 997, C + 'Ludwig_Michalek_-_Gradnja_solkanskega_mostu.jpg'),
+            ('loaf', '/assets/home/loaf.webp', 280, 260, 'https://archive.org/details/pompeiiitshistor00dyeriala'), ('me', '/assets/site/aleks-wide-800.webp', 800, 738, ''),
+        )
+        alts = {'babel': 'office_alt', 'fish': 'boat_alt', 'old': 'tool_alt', 'bridge': 'bridge_alt', 'kitchen': 'film_alt', 'me': 'c_me_alt'}
+        one = lambda k, src, w, h, url: f'<figure class="p-{k}"><div><img src="{src}" width="{w}" height="{h}" loading="lazy" alt="{self.plain(alts.get(k, "c_" + k))}"></div><figcaption><h2>{t("c_" + k)}</h2><p>{t(f"c_{k}_by")}</p>' + (f'<p><a href="{url}" aria-label="{t("pic_src")}: {self.plain("c_" + k)}">{t("pic_src")}</a></p>' if url else '') + '</figcaption></figure>\n'
+        return self.sub(t('pic_title'), self.plain('pic_desc'), t('pic_h'), t('pic_p'), back=False) + '<div class="plates">\n' + ''.join(one(*p) for p in plates) + '</div>\n' + self.close()
 
     def office(self):
         t = self.t
@@ -205,7 +214,7 @@ class Page:
         u = '8 loaves' if self.l == 'en' else '8 hlebcev'
         return self.sub(f"{self.plain('bread_t')} — Aleksander Laketa", self.plain('bread_desc'), t('bread_t'), t('bread_s'), self.loaves() + '\n') + f'''<div class="read">
 <p>{t('bread_p1')}</p><p>{t('bread_p2')}</p>
-<p><a href="{SUB}">{t('bread_sub')}</a></p>
+<p><a href="{SUB}/p/i-sold-bread-against-three-ais-everybody">{t('bread_sub')}</a></p>
 <p class="by">{t('by')}</p>
 </div>
 <section class="game" id="game" aria-labelledby="game-h">

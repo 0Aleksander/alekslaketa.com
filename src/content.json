@@ -47,10 +47,6 @@
   "en": "See what I’ve tried",
   "sl": "Kaj sem že preizkusil"
  },
- "photo_alt": {
-  "en": "Aleks mid-sentence behind a laptop at the workshop, one hand raised, wearing a black sweater and a headset microphone.",
-  "sl": "Aleks na delavnici govori za prenosnikom in ima eno roko dvignjeno. Oblečen je v črn pulover in nosi naglavni mikrofon."
- },
  "photo_cap": {
   "en": "Hamburg, September 2026",
   "sl": "Hamburg, september 2026"
@@ -63,14 +59,6 @@
   "en": "140 correct invoices. Why did the AI office say it was stuck?",
   "sl": "140 pravilnih računov. Zakaj je pisarna z umetno inteligenco sporočila, da je obtičala?"
  },
- "office_s": {
-  "en": "A simulated office got every invoice check right and still reported a “systemic impasse”. The reason was in how I’d set it up.",
-  "sl": "V simulaciji je pisarna pravilno preverila vse račune, pa je vseeno sporočila, da je prišlo do »sistemskega zastoja«. Razlog je bil v tem, kako sem zastavil poskus."
- },
- "office_l": {
-  "en": "See what went wrong",
-  "sl": "Poglej, kje se je zataknilo"
- },
  "bread_t": {
   "en": "I sold bread against three AIs.",
   "sl": "Pri prodaji kruha sem tekmoval s tremi modeli umetne inteligence."
@@ -79,10 +67,6 @@
   "en": "Five days in a simulated market. We announced prices, then set the real ones in secret. I finished third.",
   "sl": "Pet dni smo prodajali kruh na simulirani tržnici. Najprej smo napovedali cene, potem pa na skrivaj določili dejanske. Končal sem na tretjem mestu."
  },
- "bread_l": {
-  "en": "How it worked",
-  "sl": "Kako je potekal poskus"
- },
  "bread_third": {
   "en": "Four loaves in a row. The third one is mine.",
   "sl": "V vrsti so štirje hlebci. Tretji je moj."
@@ -90,18 +74,6 @@
  "game_l": {
   "en": "How much would you bake?",
   "sl": "Koliko kruha bi spekel?"
- },
- "tool_t": {
-  "en": "The tool I stopped building",
-  "sl": "Orodje, ki sem ga nehal razvijati"
- },
- "tool_s": {
-  "en": "The AI could already read the logs directly.",
-  "sl": "AI je že sam znal brati dnevnike."
- },
- "all_l": {
-  "en": "See everything I’ve tried",
-  "sl": "Poglej vse poskuse"
  },
  "close_h": {
   "en": "Show me the job everyone <i>complains about.</i>",
@@ -114,10 +86,6 @@
  "close_mail": {
   "en": "Or write to me at",
   "sl": "Lahko mi tudi pišeš na"
- },
- "credits": {
-  "en": "Pictures: the Flammarion engraving, 1888; the Tower of Babel by Gustave Doré, 1866; a pastry kitchen by Bénard; fishermen from the Wellcome Collection; bread from Pompeii, 1868; the man with the hourglass by C. G. Schultze, 1770, Wellcome Collection; the Solkan bridge by Ludwig Michalek, about 1905. Photo: iamtu.gallery.",
-  "sl": "Na slikah so Flammarionova gravura iz leta 1888, babilonski stolp, ki ga je leta 1866 upodobil Gustave Doré, Bénardova upodobitev slaščičarske kuhinje, ribiča iz zbirke Wellcome Collection, kruh iz Pompejev iz leta 1868, mož s peščeno uro, ki ga je leta 1770 upodobil C. G. Schultze (Wellcome Collection), in solkanski most, ki ga je okoli leta 1905 upodobil Ludwig Michalek. Fotografija je delo iamtu.gallery."
  },
  "arch_title": {
   "en": "Experiments — Aleksander Laketa",
@@ -143,10 +111,6 @@
   "en": "An engraving from 1770 of a tired old man sitting with his hands folded, next to an hourglass and a skull.",
   "sl": "Na gravuri iz leta 1770 utrujen starec sedi s sklenjenimi rokami. Ob njem sta peščena ura in lobanja."
  },
- "boat_t": {
-  "en": "The AI told me to check a part my engine doesn’t have",
-  "sl": "Umetna inteligenca mi je svetovala, naj preverim del, ki ga moj motor sploh nima"
- },
  "boat_p1": {
   "en": "On holiday in August, our boat engine kept dying. The AI sent me looking for a part that engine doesn’t even have. The useful clue was one we could see ourselves. With the cover off, the engine ran fine. With the cover on, it died again.",
   "sl": "Avgusta na dopustu nam je motor na čolnu kar naprej ugašal. Umetna inteligenca me je poslala iskat del, ki ga ta motor sploh nima. Tisto, kar nam je pomagalo najti vzrok, smo opazili sami. Brez pokrova je motor delal brez težav. Ko smo pokrov namestili nazaj, je spet ugasnil."
@@ -166,10 +130,6 @@
  "bridge_tag": {
   "en": "Planned. No results yet.",
   "sl": "Načrt imam, rezultatov še ne."
- },
- "bridge_t": {
-  "en": "How fast could I bring it all <i>back?</i>",
-  "sl": "Kako hitro bi lahko vse skupaj <i>spet zagnal?</i>"
  },
  "bridge_p1": {
   "en": "For my diploma I’m going to switch off a whole cloud region with everything running in it, and time how long it takes me to bring it back. The plan is written. I haven’t switched anything off yet.",
@@ -248,8 +208,8 @@
   "sl": "Po petih dneh sem bil med štirimi prodajalci tretji."
  },
  "bread_sub": {
-  "en": "Longer stories will go on my Substack.",
-  "sl": "Daljše zgodbe bom objavljal na svojem Substacku."
+  "en": "Read the full story on my Substack.",
+  "sl": "Celo zgodbo lahko prebereš na mojem Substacku (v angleščini)."
  },
  "game_p": {
   "en": "This is a smaller game about one decision, and it doesn’t replay the week above. You don’t set the price here. You only choose how much to bake. A loaf costs €1 to make and sells for €2. Between 20 and 100 people come by, and each buys one loaf. Whatever’s left gets thrown away.",
@@ -443,33 +403,9 @@
   "en": "When something new comes out, I give it a job where I can check the answer. Sometimes it goes well. The other times make better stories.",
   "sl": "Ko pride na trg kaj novega, mu dam nalogo, pri kateri lahko preverim odgovor. Včasih gre vse lepo po načrtu. Drugič pa imam vsaj boljšo zgodbo."
  },
- "exp_p": {
-  "en": "I try things with AI and write down what happened, including when I lose.",
-  "sl": "Z AI preizkušam različne stvari in pišem o tem, kako se je izšlo. Tudi ko izgubim."
- },
- "x_office": {
-  "en": "Every invoice was right. The AI office still said it was <i>stuck.</i>",
-  "sl": "Vsi računi so bili pravilni, AI pisarna pa je kar trdila, da je <i>obtičala.</i>"
- },
- "x_bread": {
-  "en": "I sold bread against three AIs. I came <i>third.</i>",
-  "sl": "V prodaji kruha sem se pomeril s tremi AI-ji. Bil sem <i>tretji.</i>"
- },
- "x_tool": {
-  "en": "AI wrote me a tool in four minutes. I didn’t <i>need it.</i>",
-  "sl": "AI mi je v štirih minutah napisal orodje, ki ga sploh nisem <i>rabil.</i>"
- },
- "x_boat": {
-  "en": "AI sent me looking for a part my engine <i>doesn’t have.</i>",
-  "sl": "AI me je poslal iskat del, ki ga moj motor <i>sploh nima.</i>"
- },
  "x_bridge": {
   "en": "Next: switch off a whole cloud region and time the <i>way back.</i>",
   "sl": "Naslednjič izklopim celo regijo v oblaku in izmerim, kako hitro bo vse <i>spet delalo.</i>"
- },
- "x_game": {
-  "en": "Play the bread game",
-  "sl": "Preizkusi igro s peko kruha"
  },
  "film_label": {
   "en": "A walk through a busy kitchen",
@@ -479,16 +415,172 @@
   "en": "An old engraving of a crowded pastry kitchen, with everyone busy at a different job.",
   "sl": "Stara gravura slaščičarske kuhinje, polne ljudi, kjer vsak počne nekaj drugega."
  },
- "babel_alt": {
-  "en": "Doré’s engraving of the Tower of Babel, with a crowd of people who can no longer understand each other.",
-  "sl": "Doréjeva gravura babilonskega stolpa z množico ljudi, ki se med seboj ne razumejo več."
+ "exp_home": {
+  "en": "I’ve run a simulated office full of AI agents, sold bread against three AIs and let one help with a broken boat engine. If you want to see how that went, go over to the experiments.",
+  "sl": "Simuliral sem pisarno, polno AI agentov, s tremi AI-ji tekmoval v prodaji kruha in enemu pustil, da mi pomaga popraviti motor na čolnu. Če te zanima, kako se je vse to izšlo, pokukaj med poskuse."
  },
- "x_bread_s": {
+ "exp_go": {
+  "en": "See the experiments",
+  "sl": "Poglej poskuse"
+ },
+ "q_office": {
+  "en": "Can ten AIs run <i>an office?</i>",
+  "sl": "Lahko deset AI-jev vodi <i>pisarno?</i>"
+ },
+ "a_office": {
+  "en": "Not quite.",
+  "sl": "Ne čisto."
+ },
+ "p_office": {
+  "en": "They got all 140 invoice checks right and still told me they were stuck.",
+  "sl": "Vseh 140 računov so preverili brez napake, pa so mi vseeno javili, da ne morejo naprej."
+ },
+ "q_bread": {
+  "en": "Can I sell more bread than <i>three AIs?</i>",
+  "sl": "Lahko prodam več kruha kot <i>trije AI-ji?</i>"
+ },
+ "a_bread": {
+  "en": "I came third.",
+  "sl": "Bil sem tretji."
+ },
+ "p_bread": {
   "en": "Five days in a simulated market. We told each other our prices, then set the real ones in secret.",
   "sl": "Pet dni smo prodajali kruh na simulirani tržnici. Najprej smo napovedali cene, potem pa na skrivaj določili dejanske."
  },
- "x_boat_s": {
-  "en": "The clue that mattered was one we could see ourselves.",
-  "sl": "Tisto, kar nam je pomagalo najti vzrok, smo opazili sami."
+ "q_boat": {
+  "en": "Can AI fix <i>a boat engine?</i>",
+  "sl": "Lahko AI popravi <i>motor na čolnu?</i>"
+ },
+ "a_boat": {
+  "en": "Not this one.",
+  "sl": "Tega ne."
+ },
+ "p_boat": {
+  "en": "It sent me looking for a part my engine doesn’t have.",
+  "sl": "Poslal me je iskat del, ki ga moj motor sploh nima."
+ },
+ "q_tool": {
+  "en": "Can AI build me a tool in <i>four minutes?</i>",
+  "sl": "Mi lahko AI naredi orodje v <i>štirih minutah?</i>"
+ },
+ "a_tool": {
+  "en": "Yes. I didn’t need it.",
+  "sl": "Ja, ampak ga nisem rabil."
+ },
+ "p_tool": {
+  "en": "The AI could already do the job without my tool.",
+  "sl": "AI je že brez mojega orodja znal opraviti isto delo."
+ },
+ "q_bridge": {
+  "en": "How fast can I bring back a whole <i>cloud region?</i>",
+  "sl": "Kako hitro lahko spet zaženem celo <i>regijo v oblaku?</i>"
+ },
+ "a_bridge": {
+  "en": "I don’t know yet.",
+  "sl": "Ne vem še."
+ },
+ "p_bridge": {
+  "en": "It’s for my diploma. The plan is written, and nothing is switched off yet.",
+  "sl": "To delam za diplomo in načrt sem že napisal, izklopil pa nisem še ničesar."
+ },
+ "more": {
+  "en": "Read the whole story",
+  "sl": "Preberi celo zgodbo"
+ },
+ "more_plan": {
+  "en": "Read the plan",
+  "sl": "Preberi načrt"
+ },
+ "pic_nav": {
+  "en": "Credits",
+  "sl": "Avtorji slik"
+ },
+ "pic_h": {
+  "en": "Who made <i>the pictures</i>",
+  "sl": "Kdo je naredil <i>te slike?</i>"
+ },
+ "pic_p": {
+  "en": "Almost everything on this site is an old print that anyone is free to use. Here they are in full, with the people who made them.",
+  "sl": "Skoraj vse slike na tej strani so stare grafike, ki jih lahko vsak prosto uporablja. Tu si jih lahko ogledaš v celoti in izveš, kdo jih je naredil."
+ },
+ "pic_title": {
+  "en": "Picture credits — Aleksander Laketa",
+  "sl": "Avtorji slik — Aleksander Laketa"
+ },
+ "pic_desc": {
+  "en": "The old engravings on this site, shown in full, with the people who made them and where to find the originals.",
+  "sl": "Tu si lahko v celoti ogledaš stare gravure s te strani, izveš, kdo jih je naredil in kje najdeš izvirnike."
+ },
+ "pic_src": {
+  "en": "See the original",
+  "sl": "Poglej izvirnik"
+ },
+ "c_sky": {
+  "en": "A man looks behind the sky",
+  "sl": "Mož pogleda za nebo"
+ },
+ "c_sky_by": {
+  "en": "Nobody knows who engraved it. It was printed in Camille Flammarion’s book about the atmosphere in 1888.",
+  "sl": "Nihče ne ve, kdo je izdelal gravuro. Leta 1888 so jo natisnili v knjigi Camilla Flammariona o ozračju."
+ },
+ "c_kitchen": {
+  "en": "A pastry kitchen",
+  "sl": "Slaščičarska kuhinja"
+ },
+ "c_kitchen_by": {
+  "en": "Engraved by Bénard. In my version there’s no meat hanging from the ceiling.",
+  "sl": "Gravuro je izdelal Bénard. Pri meni s stropa ne visi meso."
+ },
+ "c_babel": {
+  "en": "The Confusion of Tongues",
+  "sl": "Zmešnjava jezikov"
+ },
+ "c_babel_by": {
+  "en": "Gustave Doré, from his illustrated Bible, 1866.",
+  "sl": "Gustave Doré jo je ustvaril za svojo ilustrirano Biblijo iz leta 1866."
+ },
+ "c_fish": {
+  "en": "Two fishermen and a lobster",
+  "sl": "Dva ribiča in jastog"
+ },
+ "c_fish_by": {
+  "en": "Engraved by E. Bure after a painting by J. C. Hook.",
+  "sl": "E. Bure je gravuro izdelal po sliki J. C. Hooka."
+ },
+ "c_old": {
+  "en": "The misery of old age",
+  "sl": "Bridkosti starosti"
+ },
+ "c_old_by": {
+  "en": "Engraved by C. G. Schultze in 1770, after C.‑F. Hutin.",
+  "sl": "C. G. Schultze je gravuro izdelal leta 1770 po delu C.‑F. Hutina."
+ },
+ "c_loaf": {
+  "en": "Bread from Pompeii",
+  "sl": "Kruh iz Pompejev"
+ },
+ "c_loaf_by": {
+  "en": "From Thomas Dyer’s book about Pompeii, 1868.",
+  "sl": "Slika je iz knjige Thomasa Dyerja o Pompejih iz leta 1868."
+ },
+ "c_bridge": {
+  "en": "Building the Solkan bridge",
+  "sl": "Gradnja solkanskega mostu"
+ },
+ "c_bridge_by": {
+  "en": "Ludwig Michalek, 1905 or 1906. The bridge is near my home.",
+  "sl": "Ludwig Michalek je sliko ustvaril leta 1905 ali 1906. Doma sem blizu tega mostu."
+ },
+ "c_me": {
+  "en": "Me in Hamburg",
+  "sl": "Jaz v Hamburgu"
+ },
+ "c_me_by": {
+  "en": "Photo by iamtu.gallery at bit summit, September 2026.",
+  "sl": "Fotografijo je septembra 2026 na dogodku bit summit posnel iamtu.gallery."
+ },
+ "c_me_alt": {
+  "en": "Aleks speaking behind a laptop at the workshop, one hand raised, in front of a brick wall and a dark green door.",
+  "sl": "Aleks na delavnici govori za prenosnikom in eno roko drži v zraku. Za njim sta opečnata stena in temno zelena vrata."
  }
 }
