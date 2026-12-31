@@ -53,12 +53,12 @@ h1{font-size:min(6vw,11svh);max-width:8.6em;line-height:1.02}
 .shards img:nth-child(1){width:8vw;left:55vw;top:14svh}
 .shards img:nth-child(2){width:4.6vw;left:-1.2vw;top:86svh}
 .shards img:nth-child(3){width:5vw;left:48vw;top:33svh}
-.cap{background:var(--cream);color:#000}
+.cap{position:relative;z-index:1;background:var(--cream);color:#000}
 .cap h2{color:var(--cobalt);font-size:clamp(44px,6.1vw,112px);line-height:.98}
 .cap h2 i{font-size:1.3em;line-height:.82}
 .cap p{margin-top:1.3em;max-width:26em;font-size:1.08em}
 .f1{color:var(--cream);background:var(--cobalt);padding:12vw var(--gut)}.f1 h2{color:inherit;max-width:8em}
-.f2{padding:9vw var(--gut) 0}.f2 img{width:calc(100% + var(--gut)*2);max-width:none;margin:4vw calc(var(--gut)*-1) 0;mix-blend-mode:multiply}
+.f2{padding:9vw var(--gut) 0}.f2 picture{display:block}.f2 img{width:calc(100% + var(--gut)*2);max-width:none;margin:4vw calc(var(--gut)*-1) 0;mix-blend-mode:multiply}
 .job{display:grid;grid-template-columns:5fr 6fr;gap:6vw;align-items:center;padding:7vw var(--gut)}
 .job:nth-child(even){grid-template-columns:6fr 5fr}.job:nth-child(even) img{order:2}
 .rolling .pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--cobalt)}
@@ -67,9 +67,9 @@ h1{font-size:min(6vw,11svh);max-width:8.6em;line-height:1.02}
 .rolling .pin canvas.on{opacity:1}
 .rolling .say{position:absolute;inset:0;min-height:0;will-change:transform,opacity}
 .rolling .cap{position:absolute;z-index:3;inset:0;background:none;padding:64px var(--gut) 0;display:flex;flex-direction:column;justify-content:center;visibility:hidden;opacity:0;will-change:transform,opacity;pointer-events:none}
-.rolling .cap img{display:none}
+.rolling .cap img,.rolling .cap picture{display:none}
 .rolling .f1{color:var(--cream)}.rolling .f1 h2{font-size:min(7.4vw,13svh);max-width:6.6em}
-.rolling .f2{justify-content:flex-start;flex-direction:row;gap:5vw;align-items:center;height:30svh;min-height:min(234px,46svh);bottom:auto}
+.rolling .f2{padding-top:88px;justify-content:flex-start;flex-direction:row;gap:5vw;align-items:center;height:30svh;min-height:min(234px,46svh);bottom:auto}
 .rolling .f2 h2{font-size:min(5.4vw,9.4svh);max-width:9.6em;flex:none}.rolling .f2 p{margin:0;font-size:1em}
 .rolling .job{align-items:flex-start}.rolling .job>div{width:40vw}.rolling .j1>div{margin-left:auto;width:38vw}
 .rolling .job h2{font-size:min(6.6vw,12svh)}
@@ -186,7 +186,7 @@ input[type=range]:disabled{cursor:default}
 .sums{margin-top:.6em;font-variant-numeric:lining-nums tabular-nums}
 .sums div{display:flex;justify-content:space-between;gap:1em;padding:.42em 0;border-top:1px solid var(--cream)}
 .sums div:last-child{font:400 1.7em/1.3 "Caslon Display",Georgia,serif}
-.sums dd{margin:0}
+.sums dd{margin:0;white-space:nowrap}
 
 .lost h1{font-size:clamp(56px,8vw,150px)}.lost .close>div>div{margin-top:3em}.lost main{min-height:100svh!important}
 
@@ -234,5 +234,5 @@ nav{gap:0 16px;flex-wrap:nowrap;margin-left:auto}.top>.lang{margin-left:0;margin
 @media (max-width:374px){.name svg{display:none}.top,.home .top{font-size:14px;gap:0 7px}.top .go.small{padding-inline:.65em}}
 @media (max-aspect-ratio:105/100) and (max-height:640px){.shards{display:none}.say{min-height:0;padding-top:66px}.say>p:not(.act){font-size:16px;line-height:1.38}.say .go{font-size:18px}.say>.act{margin-top:.7em;gap:0 20px}.say>.act a:not(.go){display:none}.rolling .sky{--h:max(100svh,560px);top:62svh}}
 /* a phone on its side, or a page zoomed to 200% */
-@media (min-aspect-ratio:105/100) and (max-height:520px){.top{padding-top:10px;font-size:15px}.top .wide,.top .mid{display:none}.say,.rolling .cap{padding-top:58px;padding-bottom:10px}h1{font-size:10svh}.say h1 i{font-size:1.25em}.say>p{font-size:15px;line-height:1.4;margin-top:.7em;max-width:44vw}.say>.act{margin-top:.7em;gap:0 18px;max-width:50vw}.say .go{font-size:16px;padding:.65em 1em .7em}.say>.act a:not(.go){display:none}.top.bar{padding-block:5px}.rolling .sky{--h:100svh}.cap p{font-size:15px;line-height:1.42;margin-top:.8em}.rolling .f2 p{font-size:14px}.rolling .job h2{font-size:12svh}.rolling .f2 h2{font-size:9svh}}
+@media (min-aspect-ratio:105/100) and (max-height:520px){.top{padding-top:10px;font-size:15px}.top .wide,.top .mid{display:none}.say,.rolling .cap{padding-top:58px;padding-bottom:10px}h1{font-size:10svh}.say h1 i{font-size:1.25em}.say>p{font-size:15px;line-height:1.4;margin-top:.7em;max-width:44vw}.say>.act{margin-top:.7em;gap:0 18px;max-width:50vw}.say .go{font-size:16px;padding:.65em 1em .7em}.say>.act a:not(.go){display:none}.top.bar{padding-block:5px}.rolling .sky{--h:100svh}.cap p{font-size:15px;line-height:1.42;margin-top:.8em}.rolling .f2 p{font-size:14px}.rolling .job h2{font-size:12svh}.rolling .f2{padding-top:58px}.rolling .f2 h2{font-size:9svh}}
 @media (max-width:359px){.go{padding-inline:1em}}

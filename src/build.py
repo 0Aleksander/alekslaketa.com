@@ -126,7 +126,7 @@ class Page:
 </div>
 <div class="caps">
 <div class="cap f1"><h2>{t('f1')}</h2></div>
-<div class="cap f2"><h2>{t('f2')}</h2><p>{t('f2p')}</p><img src="/assets/home/room-d.webp" width="3000" height="1521" loading="lazy" alt="{self.plain('film_alt')}"></div>
+<div class="cap f2"><h2>{t('f2')}</h2><p>{t('f2p')}</p><picture><source media="(max-width: 899px)" srcset="/assets/site/kitchen-m.webp"><img src="/assets/site/kitchen-d.webp" width="3382" height="1715" loading="lazy" alt="{self.plain('film_alt')}"></picture></div>
 {job(1)}
 {job(2)}
 {job(3)}

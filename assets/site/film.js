@@ -28,11 +28,13 @@ const LENGTH = 8.2;
 const inOut = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
 const mixLog = (a, b, t) => a * Math.pow(b / a, t);
 
+let plain = () => root.classList.remove('rolling');      // back to the ordinary page, whatever went wrong
+
 async function start() {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const stage = createStage(canvas); if (!stage) return;
   let dead = false;
-  const flat = () => { dead = true; root.classList.remove('rolling'); top.classList.remove('bar'); say.removeAttribute('style'); for (const c of [...caps, ...shards]) c.removeAttribute('style'); };
+  const flat = plain = () => { dead = true; root.classList.remove('rolling'); film.style.height = ''; pin.style.background = ''; sky.style.opacity = ''; top.classList.remove('bar'); say.removeAttribute('style'); for (const c of [...caps, ...shards]) c.removeAttribute('style'); };
   canvas.addEventListener('webglcontextlost', (e) => { e.preventDefault(); flat(); });
   root.classList.add('rolling'); film.style.height = `${(LENGTH + 1) * 100}svh`;
   if (location.hash.length > 1) document.getElementById(location.hash.slice(1))?.scrollIntoView();
@@ -102,17 +104,22 @@ async function start() {
         if (left > 0) { const kk = disc.r / R; if (left === 1) stage.flat(world, COBALT, disc); stage.draw(world, { x: disc.x - CX * kk, y: disc.y - CY * kk, k: kk, ink: COBALT, paper: CREAM, circle: disc, fade: left }); }
         stage.ring(world, COBALT, disc, left === 1 ? Math.max(1, 9 * k1) : Math.max(2, disc.r * 0.018));
       }
-    } else { stage.flat(world, COBALT, null); }
+    } else { stage.flat(world, CREAM, null); }          // the kitchen is still on its way; the words can be read
 
-    // The opening words leave with the scroll; the loose pieces of sky fall towards the universe.
-    const away = range(s, 0.1, 0.55);
-    say.style.transform = `translate3d(0,${-away * H * 0.12}px,0)`; say.style.opacity = String(1 - smooth(away)); say.style.visibility = away >= 1 ? 'hidden' : '';
+    words(s);
+    // The loose pieces of sky fall towards the universe.
     shards.forEach((e, i) => { const f = Math.pow(g, 1.5 + i * 0.5), up = -Math.min(s, 1.4) * H * [0.02, 0.19, 0.06][i];
       e.style.transform = `translate3d(${c.x + (e.c[0] - x0) * f - e.c[0]}px,${c.y + (e.c[1] - y0) * f - e.c[1] + up}px,0) scale(${f}) rotate(${(1 - g) * 70 + s * 14 * (i + 1)}deg)`; e.style.opacity = String(range(f, 0.35, 0.7)); });
+  }
+  function words(s) {
+    const away = range(s, 0.1, 0.55);
+    say.style.transform = `translate3d(0,${-away * H * 0.12}px,0)`; say.style.opacity = String(1 - smooth(away)); say.style.visibility = away >= 1 ? 'hidden' : '';
     caps.forEach((e, i) => { const [a, b, y, q] = WORDS[i], v = smooth(range(s, a, b)), out = smooth(range(s, y, q));
       e.style.opacity = String(v * (1 - out)); e.style.visibility = v * (1 - out) > 0.002 ? 'visible' : 'hidden'; e.style.transform = `translate3d(0,${(1 - v) * 46 - out * 34}px,0)`; });
     top.classList.toggle('bar', s > PULL[0] - 0.05);
   }
+  // Until the first picture is ready the words already follow the scroll, on plain colour.
+  function early(s) { words(s); const v = 1 - range(s, 1.3, 1.9); sky.style.opacity = String(v); pin.style.background = v > 0 ? '' : '#F5EFE0'; for (const e of shards) e.style.opacity = String(1 - range(s, 0.3, 0.9)); }
   function kitchen(cam, bare) {
     stage.draw(room, { x: cam.x, y: cam.y, k: cam.K, ink: BLACK, paper: CREAM, bare });
     const f = range(cam.K, 0.95, 1.5); if (f > 0) stage.draw(oven, { x: cam.x + 250 * cam.K, y: cam.y + 540 * cam.K, k: cam.K, ink: BLACK, paper: CREAM, fade: f, bare });
@@ -126,21 +133,25 @@ async function start() {
   let s = 0, raf = 0, then = 0, dirty = true;
   const goal = () => clamp(-film.getBoundingClientRect().top / Math.max(1, pin.clientHeight), 0, LENGTH);
   function tick(now) {
-    raf = 0; if (dead || !world) return;
+    raf = 0; if (dead) return;
     const g = goal(), dt = Math.min(400, now - (then || now - 16)); then = now;
     const q = 1 - Math.exp(-dt / 110); s = Math.abs(g - s) < 0.0006 || Math.abs(g - s) > 3 ? g : lerp(s, g, q);
     px = lerp(px, mx, q * 0.6); py = lerp(py, my, q * 0.6);
     const moving = s !== g || Math.abs(px - mx) + Math.abs(py - my) > 0.002;
     if (canvas.clientWidth !== W || canvas.clientHeight !== H) measure();
-    if (film.getBoundingClientRect().bottom > -50 || dirty) render(s); else top.classList.add('bar');
+    if (film.getBoundingClientRect().bottom > -50 || dirty) (world ? render : early)(s); else top.classList.add('bar');
     dirty = false; if (moving) ask(); else then = 0;
   }
   function ask() { if (!raf) raf = requestAnimationFrame(tick); }
   const redraw = () => { dirty = true; measure(); ask(); };
+  const turned = () => {                                 // a turned phone stays on the same picture
+    if (dead) return; const h = H, keep = s; redraw();
+    if (h && h !== H && keep > 0.05 && keep < LENGTH) scrollTo({ top: film.offsetTop + keep * H, behavior: 'instant' });
+  };
 
+  measure(); addEventListener('scroll', ask, { passive: true }); addEventListener('resize', turned); ask();
   await loadWorld(); if (dead) return;
-  await document.fonts.ready; measure(); s = goal(); render(s); canvas.classList.add('on');
-  addEventListener('scroll', ask, { passive: true }); addEventListener('resize', redraw);
+  await document.fonts.ready; if (dead) return; sky.style.opacity = ''; pin.style.background = ''; measure(); s = goal(); render(s); canvas.classList.add('on');
   shape.addEventListener('change', () => loadWorld().then(redraw, flat));
   const small = matchMedia('(max-width: 899px)').matches;
   [oven, room] = await Promise.all([stage.plate(`${A}oven.webp`, [760, 460]), stage.plate(`/assets/site/kitchen-${small ? 'm' : 'd'}.webp`, [3382, PH])]);
@@ -149,4 +160,4 @@ async function start() {
   // Then the close-ups, one at a time so scrolling never waits for them. The dog needs his most.
   for (const c of small ? [CLOSE[3]] : CLOSE) { try { const p = await stage.plate(`/assets/site/${c[0]}.webp`, [c[3], c[4]]); stage.draw(p, { x: 0, y: 0, k: 0.01, ink: COBALT, paper: COBALT }); c.plate = p; redraw(); } catch { /* the ordinary plate is still there */ } }
 }
-start().catch((err) => { console.error(err); document.documentElement.classList.remove('rolling'); });
+start().catch((err) => { console.error(err); plain(); });

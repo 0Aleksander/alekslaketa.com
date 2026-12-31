@@ -500,16 +500,16 @@
   "sl": "Kdo je naredil <i>te slike?</i>"
  },
  "pic_p": {
-  "en": "Almost everything on this site is an old print that anyone is free to use. Here they are in full, with the people who made them.",
-  "sl": "Skoraj vse slike na tej strani so stare grafike, ki jih lahko vsak prosto uporablja. Tu si jih lahko ogledaš v celoti in izveš, kdo jih je naredil."
+  "en": "Almost everything on this site is an old print that anyone is free to use. Here they are, with the people who made them.",
+  "sl": "Skoraj vse slike na tej strani so stare grafike, ki jih lahko vsak prosto uporablja. Tu si jih lahko ogledaš in izveš, kdo jih je naredil."
  },
  "pic_title": {
   "en": "Picture credits — Aleksander Laketa",
   "sl": "Avtorji slik — Aleksander Laketa"
  },
  "pic_desc": {
-  "en": "The old engravings on this site, shown in full, with the people who made them and where to find the originals.",
-  "sl": "Tu si lahko v celoti ogledaš stare gravure s te strani, izveš, kdo jih je naredil in kje najdeš izvirnike."
+  "en": "The old engravings on this site, with the people who made them and where to find the originals.",
+  "sl": "Tu si lahko ogledaš stare gravure s te strani, izveš, kdo jih je naredil in kje najdeš izvirnike."
  },
  "pic_src": {
   "en": "See the original",
@@ -528,8 +528,8 @@
   "sl": "Slaščičarska kuhinja"
  },
  "c_kitchen_by": {
-  "en": "Engraved by Bénard. In my version there’s no meat hanging from the ceiling.",
-  "sl": "Gravuro je izdelal Bénard. Pri meni s stropa ne visi meso."
+  "en": "Engraved by Bénard. In my version I took out the meat and put bread on the chopping block.",
+  "sl": "Gravuro je izdelal Bénard. V svoji različici sem odstranil meso in na tnalo položil kruh."
  },
  "c_babel": {
   "en": "The Confusion of Tongues",

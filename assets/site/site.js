@@ -7,7 +7,7 @@ if (document.body.classList.contains('home')) {
   const sl = document.documentElement.lang === 'sl', archive = sl ? '/sl/poskusi/' : '/en/experiments/';
   const moved = { boat: '#boat', waiting: '#log-tool', bridge: '#bridge', guess: '', bread: sl ? 'kruh/#game' : 'bread/#game' }, renamed = { who: 'about', me: 'about', 'o-meni': 'about', zakaj: 'about', last: 'call', kontakt: 'call', primer: 'how', kako: 'how', kaj: 'how' };
   const old = location.hash.slice(1);
-  if (old in moved) location.replace(archive + moved[old]); else if (old in renamed) location.replace('#' + renamed[old]);
+  if (Object.hasOwn(moved, old)) location.replace(archive + moved[old]); else if (Object.hasOwn(renamed, old)) location.replace('#' + renamed[old]);
 }
 // 3. A link to one experiment opens its story.
 const open = () => { const d = location.hash.length > 1 && document.getElementById(location.hash.slice(1))?.querySelector('details'); if (d) d.open = true; };
