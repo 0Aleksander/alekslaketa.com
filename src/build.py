@@ -107,7 +107,7 @@ class Page:
 
     def home(self):
         t = self.t
-        pre = '<link rel="preload" href="/assets/site/sky-m.webp" as="image" media="(max-aspect-ratio: 105/100)">\n<link rel="preload" href="/assets/site/sky-d.webp" as="image" media="(min-aspect-ratio: 105/100)">\n' + f'<link rel="preload" href="{F}pinyon-script-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n<script type="module" src="/assets/site/film.js"></script>\n'
+        pre = '<link rel="preload" href="/assets/site/sky-m.webp" as="image" media="(max-aspect-ratio: 105/100)">\n<link rel="preload" href="/assets/site/sky-d.webp" as="image" media="(min-aspect-ratio: 105/100)">\n' + f'<link rel="preload" href="{F}pinyon-script-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n<link rel="modulepreload" href="/assets/site/stage.js">\n<script type="module" src="/assets/site/film.js"></script>\n'
         job = lambda i: f'<div class="cap job j{i}"><img src="/assets/site/job-{i}.webp" width="640" height="640" loading="lazy" alt=""><div><h2>{t(f"j{i}")}</h2><p>{t(f"j{i}p")}</p></div></div>'
         step = lambda i: f'<li><h3>{t(f"w{i}")}</h3><p>{t(f"w{i}p")}</p></li>'
         peek = lambda key, img, w, h, q: f'<a href="{key}" aria-label="{self.plain(q)}"><img src="{img}" width="{w}" height="{h}" loading="lazy" alt=""></a>'
@@ -174,7 +174,7 @@ class Page:
             return f'<article class="ask"{f" id={chr(34)}{id_}{chr(34)}" if id_ else ""}>{pic}<div><h2>{q}</h2><p class="verdict">{t("a_" + key)}</p><p>{t("p_" + key)}</p>{tail}</div></article>\n'
         img = lambda n, w, h, alt: f'<img src="/assets/site/{n}.webp" width="{w}" height="{h}" loading="lazy" alt="{self.plain(alt)}">'
         return self.sub(t('arch_title'), self.plain('arch_desc'), t('exp_h'), t('arch_p'), back=False) + '<div class="asks">\n' + (
-            row('office', img('babel', 1100, 1386, 'office_alt'), href=self.to('office'))
+            row('office', img('babel', 1100, 1386, 'office_alt').replace('loading="lazy"', 'srcset="/assets/site/babel-m.webp 640w, /assets/site/babel.webp 1100w" sizes="(max-width: 820px) 60vw, 34vw" fetchpriority="high"'), href=self.to('office'))
             + row('bread', self.loaves(), href=self.to('bread'))
             + row('boat', img('boat-ink', 1000, 775, 'boat_alt'), 'boat', body=('boat_p1', 'boat_p2', 'boat_p3'))
             + row('tool', img('waiting-ink', 760, 994, 'tool_alt'), 'log-tool', body=('tool_p1', 'tool_p2'))

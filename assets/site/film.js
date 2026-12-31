@@ -41,7 +41,7 @@ async function start() {
 
   const A = '/assets/home/', shape = matchMedia('(max-aspect-ratio: 105/100)');
   let world = null, room = null, oven = null, o = null, W = 0, H = 0, tall = false, bar = 64, under = 0;
-  const loadWorld = async () => { const m = shape.matches, n = m ? 'm' : 'd'; world = await stage.plate(`${A}world-${n}.webp`, [m ? 1120 : 1580, 1261], `${A}world-${n}-mask.webp`); };
+  const loadWorld = async () => { const m = shape.matches, n = m ? 'm' : 'd'; world = await stage.plate(`/assets/site/world-${n}.webp`, [m ? 1120 : 1580, 1261], `${A}world-${n}-mask.webp`); };
   const measure = () => {
     ({ w: W, h: H } = stage.resize()); tall = shape.matches; bar = top.offsetHeight;
     under = Math.max(...[...caps[1].children].map((e) => e.offsetTop + e.offsetHeight));       // where the words above the kitchen end
@@ -154,7 +154,7 @@ async function start() {
   await document.fonts.ready; if (dead) return; sky.style.opacity = ''; pin.style.background = ''; measure(); s = goal(); render(s); canvas.classList.add('on');
   shape.addEventListener('change', () => loadWorld().then(redraw, flat));
   const small = matchMedia('(max-width: 899px)').matches;
-  [oven, room] = await Promise.all([stage.plate(`${A}oven.webp`, [760, 460]), stage.plate(`/assets/site/kitchen-${small ? 'm' : 'd'}.webp`, [3382, PH])]);
+  [oven, room] = await Promise.all([stage.plate('/assets/site/oven.webp', [760, 460]), stage.plate(`/assets/site/kitchen-${small ? 'm' : 'd'}.webp`, [3382, PH])]);
   for (const q of [room, oven]) stage.draw(q, { x: 0, y: 0, k: 0.01, ink: COBALT, paper: COBALT });   // warm up the graphics card
   redraw();
   // Then the close-ups, one at a time so scrolling never waits for them. The dog needs his most.
